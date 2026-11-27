@@ -5,7 +5,7 @@
 
 Collects NAV and fact-sheet data for **18 Tata AIA Life ULIP funds** every night and shows it on a plain-language dashboard. Returns are measured **from January 2023**.
 
-**Live dashboard:** <https://dts-devops-20309.github.io/mutual-fund-tracker/>
+**Live dashboard:** [tata-aia-fund-tracker](https://dts-devops-20309.github.io/tata-aia-fund-tracker/)
 
 ---
 
