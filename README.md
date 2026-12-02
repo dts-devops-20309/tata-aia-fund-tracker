@@ -158,7 +158,7 @@ To track another fund, add its `code`, `sfin` and `name` to `funds.json`, then b
 
 - **Run health:** each fetch run writes a JSON summary to the Actions run page and to [`data/status.json`](data/status.json). Funds with no NAV in the last 4 days are listed under `stale_funds`.
 - **Failure policy:** the job fails only when *both* feeds error. A single failed feed is recorded in `errors` and the run continues.
-- **Upstream outage:** from August 2026 the public feeds stopped refreshing. As of 2026-11-16, `feed_nav_date` was still **2026-08-19** and the latest fact sheet was **June 2026**, because the backing service `sellonline.tataaia.com` showed a maintenance page. NAVs after that date came from CSV backfills. The nightly job resumes automatically once the feeds update.
+- **Upstream outage:** from August 2026 the public feeds stopped refreshing. As of 2026-12-02, `feed_nav_date` was still **2026-08-19** and the latest fact sheet was **June 2026**, because the backing service `sellonline.tataaia.com` showed a maintenance page. NAVs after that date came from CSV backfills: all 18 funds run to **2026-12-01**. The nightly job resumes automatically once the feeds update.
 - **Redeploy only:** run `pages.yml` manually from the Actions tab.
 
 ## Funds tracked
