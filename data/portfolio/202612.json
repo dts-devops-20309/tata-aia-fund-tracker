@@ -1,685 +1,145 @@
 {
   "month": "202612",
   "funds": {
-    "WLA": {
+    "MCF": {
       "month": "202610",
-      "sfin": "ULIF 010 04/01/07 WLA 110",
-      "official_name": "WHOLE LIFE AGGRESSIVE GROWTH FUND",
-      "manager": "Mr. Nimesh Mistry & Mr. Agraj Shah & Mr. Pankaj Agarwal",
-      "objective": "The primary investment objective of the fund is to maximize the returns with medium to high risk.",
-      "type": "Hybrid",
-      "risk": "Medium",
-      "aum_cr": 878.613917,
-      "benchmark": "Nifty 50 - 65%, CRISIL Composite Bond Fund Index -35%",
-      "asset_mix": {
-        "equity_pct": 68.120833,
-        "debt_pct": 29.640081,
-        "mmi_others_pct": 2.239087
-      },
-      "holdings": [
-        {
-          "name": "Reliance Industries Ltd",
-          "pct": 5.120918
-        },
-        {
-          "name": "6.01% Gsec 21-07-2030",
-          "pct": 4.930572
-        },
-        {
-          "name": "BSE Ltd",
-          "pct": 4.806207
-        },
-        {
-          "name": "6.48% Gsec 06-10-2035",
-          "pct": 3.846516
-        },
-        {
-          "name": "Bharti Airtel Ltd",
-          "pct": 3.519312
-        },
-        {
-          "name": "6.68% Gsec 07-07-2040",
-          "pct": 2.980017
-        },
-        {
-          "name": "Radico Khaitan Ltd",
-          "pct": 2.779805
-        },
-        {
-          "name": "7.32% Gsec 13-11-2030",
-          "pct": 2.705155
-        },
-        {
-          "name": "Infosys Ltd",
-          "pct": 2.567698
-        },
-        {
-          "name": "Ajanta Pharma Ltd",
-          "pct": 1.927453
-        }
-      ],
-      "sectors": [
-        {
-          "name": "Central Government Securities",
-          "pct": 25.556568
-        },
-        {
-          "name": "Financial service activities, except insurance and pension funding",
-          "pct": 12.265735
-        },
-        {
-          "name": "Manufacture of pharmaceuticals,medicinal chemical and botanical products",
-          "pct": 7.598094
-        },
-        {
-          "name": "Manufacture of coke and refined petroleum products",
-          "pct": 5.120918
-        },
-        {
-          "name": "Other financial activities",
-          "pct": 4.806207
-        },
-        {
-          "name": "Telecommunications",
-          "pct": 4.301663
-        },
-        {
-          "name": "Manufacture of machinery and equipment n.e.c.",
-          "pct": 3.978224
-        },
-        {
-          "name": "Computer programming, consultancy and related activities",
-          "pct": 3.583073
-        },
-        {
-          "name": "Other manufacturing",
-          "pct": 2.934341
-        },
-        {
-          "name": "Manufacture of motor vehicles, trailers and semi-trailers",
-          "pct": 2.843455
-        },
-        {
-          "name": "Others",
-          "pct": 27.011721
-        }
-      ],
-      "returns": {
-        "1_month": {
-          "nav": 101.8513,
-          "change_pct": -0.817957
-        },
-        "3_months": {
-          "nav": 104.2427,
-          "change_pct": -3.093262
-        },
-        "6_months": {
-          "nav": 100.2118,
-          "change_pct": 0.804696
-        },
-        "1_year": {
-          "nav": 100.9008,
-          "change_pct": 0.116352
-        },
-        "2_years": {
-          "nav": 91.8425,
-          "change_pct": 4.876447
-        },
-        "3_years": {
-          "nav": 67.2657,
-          "change_pct": 14.516655
-        },
-        "4_years": {
-          "nav": 58.9426,
-          "change_pct": 14.417534
-        },
-        "5_years": {
-          "nav": 57.8825,
-          "change_pct": 11.781638
-        },
-        "since_inception": {
-          "nav": 10.0,
-          "change_pct": 12.38263
-        }
-      },
-      "benchmark_returns": {
-        "1_month": {
-          "nav": null,
-          "change_pct": 0.993686
-        },
-        "3_months": {
-          "nav": null,
-          "change_pct": -3.959509
-        },
-        "6_months": {
-          "nav": null,
-          "change_pct": -2.037807
-        },
-        "1_year": {
-          "nav": null,
-          "change_pct": -5.914172
-        },
-        "2_years": {
-          "nav": null,
-          "change_pct": 0.116325
-        },
-        "3_years": {
-          "nav": null,
-          "change_pct": 6.472751
-        },
-        "4_years": {
-          "nav": null,
-          "change_pct": 6.460572
-        },
-        "5_years": {
-          "nav": null,
-          "change_pct": 5.501875
-        },
-        "since_inception": {
-          "nav": null,
-          "change_pct": 8.498788
-        }
-      }
-    },
-    "MIF": {
-      "month": "202610",
-      "sfin": "ULIF 075 09/05/24 MIF 110",
-      "official_name": "MIDCAP MOMENTUM INDEX FUND",
-      "manager": "Mr.Nimesh Mistry; Mr. Aman Saraf & Mr. Pankaj Agarwal",
-      "objective": "The primary investment objective of the Fund is to generate capital appreciation in the long term by investing in a portfolio of stocks indexed to the Nifty Midcap 150 Momentum 50 Index Fund. The fund will invest 80%-100% in Equity and Equity related instruments and 0%-20% in Debt Cash and Money Market Securities",
-      "type": "Equity",
-      "risk": "High",
-      "aum_cr": 883.730976,
-      "benchmark": "Nifty Midcap 150 Momentum 50 Index - 100%",
-      "asset_mix": {
-        "equity_pct": 99.103794,
-        "debt_pct": 0.0,
-        "mmi_others_pct": 0.896206
-      },
-      "holdings": [
-        {
-          "name": "Laurus Labs Ltd",
-          "pct": 8.643273
-        },
-        {
-          "name": "MCX of India Ltd",
-          "pct": 5.865642
-        },
-        {
-          "name": "The Federal Bank Ltd",
-          "pct": 4.988664
-        },
-        {
-          "name": "BSE Ltd",
-          "pct": 4.71935
-        },
-        {
-          "name": "GE Vernova T&D India Ltd",
-          "pct": 4.157372
-        },
-        {
-          "name": "Hitachi Energy India Ltd.",
-          "pct": 3.182351
-        },
-        {
-          "name": "National Aluminium Co. Ltd",
-          "pct": 3.003009
-        },
-        {
-          "name": "Polycab India Ltd",
-          "pct": 2.979434
-        },
-        {
-          "name": "AU Small Finance Bank Ltd",
-          "pct": 2.322198
-        },
-        {
-          "name": "Marico Ltd",
-          "pct": 2.292969
-        }
-      ],
-      "sectors": [
-        {
-          "name": "Financial service activities, except insurance and pension funding",
-          "pct": 16.596515
-        },
-        {
-          "name": "Manufacture of electrical equipment",
-          "pct": 11.811107
-        },
-        {
-          "name": "Other financial activities",
-          "pct": 10.584992
-        },
-        {
-          "name": "Scientific research and development",
-          "pct": 8.643273
-        },
-        {
-          "name": "Manufacture of pharmaceuticals,medicinal chemical and botanical products",
-          "pct": 8.592061
-        },
-        {
-          "name": "Manufacture of Basic Metals",
-          "pct": 6.57705
-        },
-        {
-          "name": "Manufacture of fabricated metal products, except machinery and equipment",
-          "pct": 5.317279
-        },
-        {
-          "name": "Telecommunications",
-          "pct": 5.041595
-        },
-        {
-          "name": "Civil engineering",
-          "pct": 4.214144
-        },
-        {
-          "name": "Manufacture of food products",
-          "pct": 2.292969
-        },
-        {
-          "name": "Others",
-          "pct": 20.329013
-        }
-      ],
-      "returns": {
-        "1_month": {
-          "nav": 9.4147,
-          "change_pct": -2.178508
-        },
-        "3_months": {
-          "nav": 9.7513,
-          "change_pct": -5.555157
-        },
-        "6_months": {
-          "nav": 9.4874,
-          "change_pct": -2.928094
-        },
-        "1_year": {
-          "nav": 9.6827,
-          "change_pct": -4.886034
-        },
-        "2_years": {
-          "nav": 9.8583,
-          "change_pct": -3.346103
-        },
-        "3_years": {
-          "nav": 0.0,
-          "change_pct": null
-        },
-        "4_years": {
-          "nav": 0.0,
-          "change_pct": null
-        },
-        "5_years": {
-          "nav": 0.0,
-          "change_pct": null
-        },
-        "since_inception": {
-          "nav": 10.0,
-          "change_pct": -3.418626
-        }
-      },
-      "benchmark_returns": {
-        "1_month": {
-          "nav": 60773.1,
-          "change_pct": -2.14511
-        },
-        "3_months": {
-          "nav": 62913.45,
-          "change_pct": -5.474187
-        },
-        "6_months": {
-          "nav": 61128.35,
-          "change_pct": -2.713798
-        },
-        "1_year": {
-          "nav": 61909.0,
-          "change_pct": -3.940542
-        },
-        "2_years": {
-          "nav": 63043.1,
-          "change_pct": -2.875638
-        },
-        "3_years": {
-          "nav": 0.0,
-          "change_pct": null
-        },
-        "4_years": {
-          "nav": 0.0,
-          "change_pct": null
-        },
-        "5_years": {
-          "nav": 0.0,
-          "change_pct": null
-        },
-        "since_inception": {
-          "nav": 63890.5,
-          "change_pct": -2.983904
-        }
-      }
-    },
-    "WLE": {
-      "month": "202610",
-      "sfin": "ULIF 009 04/01/07 WLE 110",
-      "official_name": "WHOLE LIFE MID CAP EQUITY FUND",
+      "sfin": "ULIF 060 15/07/14 MCF 110",
+      "official_name": "MULTI CAP FUND",
       "manager": "Mr. Nitin Bansal & Mr. Shashank Khetawat",
-      "objective": "The primary investment objective of the Fund is to generate long term capital appreciation from a portfolio that is invested predominantly in Mid Cap Equity and Mid Cap Equity linked securities.Investments in large cap equity shares will be restricted to not more than 20%.",
+      "objective": "The primary investment objective of the Fund is to generate capital appreciation in the long term by investing in a diversified portfolio of Large Cap and Mid Cap companies. The allocation between Large Cap and Mid Cap companies will be largely a function of the relative valuations of Large Cap companies as against Mid Cap companies.",
       "type": "Equity",
       "risk": "High",
-      "aum_cr": 11648.160579,
-      "benchmark": "Nifty Midcap 100-100%",
+      "aum_cr": 11716.783564,
+      "benchmark": "S&P BSE 200 - 100%",
       "asset_mix": {
-        "equity_pct": 95.55186,
+        "equity_pct": 96.280939,
         "debt_pct": 0.0,
-        "mmi_others_pct": 4.44814
+        "mmi_others_pct": 3.719061
       },
       "holdings": [
+        {
+          "name": "ICICI Bank Ltd",
+          "pct": 8.658878
+        },
         {
           "name": "One97 Communications Ltd",
-          "pct": 5.975514
-        },
-        {
-          "name": "BSE Ltd",
-          "pct": 5.746335
-        },
-        {
-          "name": "Radico Khaitan Ltd",
-          "pct": 3.959378
-        },
-        {
-          "name": "Divis Laboratories Ltd",
-          "pct": 3.698717
+          "pct": 5.102561
         },
         {
           "name": "ETERNAL LIMITED",
-          "pct": 3.200249
+          "pct": 5.004263
         },
         {
-          "name": "The Indian Hotels Company Ltd",
-          "pct": 3.170341
+          "name": "BSE Ltd",
+          "pct": 4.912685
         },
         {
-          "name": "Dixon Technologies India Ltd",
-          "pct": 2.895497
+          "name": "State Bank of India",
+          "pct": 4.289577
+        },
+        {
+          "name": "Reliance Industries Ltd",
+          "pct": 3.389295
+        },
+        {
+          "name": "Syrma SGS Technology Ltd",
+          "pct": 2.959489
+        },
+        {
+          "name": "Mahindra and Mahindra Ltd",
+          "pct": 2.681616
         },
         {
           "name": "Shriram Finance Limited",
-          "pct": 2.579776
+          "pct": 2.496795
         },
         {
-          "name": "The Federal Bank Ltd",
-          "pct": 2.571751
-        },
-        {
-          "name": "AU Small Finance Bank Ltd",
-          "pct": 2.562618
+          "name": "Divis Laboratories Ltd",
+          "pct": 2.437666
         }
       ],
       "sectors": [
         {
           "name": "Financial service activities, except insurance and pension funding",
-          "pct": 16.57367
+          "pct": 19.330416
         },
         {
           "name": "Information service activities",
-          "pct": 9.175763
+          "pct": 10.106824
+        },
+        {
+          "name": "Other financial activities",
+          "pct": 6.421753
+        },
+        {
+          "name": "Manufacture of computer, electronic and optical products",
+          "pct": 5.289632
         },
         {
           "name": "Computer programming, consultancy and related activities",
-          "pct": 6.987483
+          "pct": 5.157362
         },
         {
-          "name": "Other financial activities",
-          "pct": 5.746335
-        },
-        {
-          "name": "Scientific research and development",
-          "pct": 5.399663
-        },
-        {
-          "name": "Manufacture of motor vehicles, trailers and semi-trailers",
-          "pct": 4.950152
-        },
-        {
-          "name": "Warehousing and support activities for transportation",
-          "pct": 4.366882
-        },
-        {
-          "name": "Manufacture of electrical equipment",
-          "pct": 4.14643
-        },
-        {
-          "name": "Manufacture of computer, electronic and optical products",
-          "pct": 3.968747
-        },
-        {
-          "name": "Manufacture of beverages",
-          "pct": 3.959378
-        },
-        {
-          "name": "Others",
-          "pct": 34.725497
-        }
-      ],
-      "returns": {
-        "1_month": {
-          "nav": 172.8476,
-          "change_pct": -2.041972
-        },
-        "3_months": {
-          "nav": 180.9253,
-          "change_pct": -6.415465
-        },
-        "6_months": {
-          "nav": 165.7573,
-          "change_pct": 2.148201
-        },
-        "1_year": {
-          "nav": 163.2761,
-          "change_pct": 3.70048
-        },
-        "2_years": {
-          "nav": 153.6796,
-          "change_pct": 4.964776
-        },
-        "3_years": {
-          "nav": 105.342,
-          "change_pct": 17.138756
-        },
-        "4_years": {
-          "nav": 87.4184,
-          "change_pct": 17.970965
-        },
-        "5_years": {
-          "nav": 84.4574,
-          "change_pct": 14.924636
-        },
-        "since_inception": {
-          "nav": 10.0,
-          "change_pct": 15.346454
-        }
-      },
-      "benchmark_returns": {
-        "1_month": {
-          "nav": 59332.05,
-          "change_pct": -3.422771
-        },
-        "3_months": {
-          "nav": 62915.3,
-          "change_pct": -8.923187
-        },
-        "6_months": {
-          "nav": 59784.85,
-          "change_pct": -4.15423
-        },
-        "1_year": {
-          "nav": 59825.9,
-          "change_pct": -4.219995
-        },
-        "2_years": {
-          "nav": 56112.85,
-          "change_pct": 1.053389
-        },
-        "3_years": {
-          "nav": 38876.95,
-          "change_pct": 13.803941
-        },
-        "4_years": {
-          "nav": 31432.3,
-          "change_pct": 16.197553
-        },
-        "5_years": {
-          "nav": 30469.55,
-          "change_pct": 13.464397
-        },
-        "since_inception": {
-          "nav": 5066.3,
-          "change_pct": 13.021634
-        }
-      }
-    },
-    "ICF": {
-      "month": "202610",
-      "sfin": "ULIF 061 15/07/14 ICF 110",
-      "official_name": "INDIA CONSUMPTION FUND",
-      "manager": "Mr. Nimesh Mistry & Mr. Agraj Shah",
-      "objective": "The primary investment objective of the Fund is to generate capital appreciation in the long term by investing in a diversified portfolio of companies which would benefit from India?s Domestic Consumption growth story. The India Consumption Fund could provide an investment opportunity in the theme of rising consumption power in India for long term returns",
-      "type": "Equity",
-      "risk": "High",
-      "aum_cr": 2773.20083,
-      "benchmark": "S&P BSE 200 - 100%",
-      "asset_mix": {
-        "equity_pct": 95.588055,
-        "debt_pct": 0.0,
-        "mmi_others_pct": 4.411945
-      },
-      "holdings": [
-        {
-          "name": "BSE Ltd",
-          "pct": 4.748722
-        },
-        {
-          "name": "ETERNAL LIMITED",
-          "pct": 4.713109
-        },
-        {
-          "name": "HDFC Bank Ltd",
-          "pct": 4.475801
-        },
-        {
-          "name": "GE Vernova T&D India Ltd",
-          "pct": 2.948028
-        },
-        {
-          "name": "Radico Khaitan Ltd",
-          "pct": 2.891724
-        },
-        {
-          "name": "Titan Company Ltd",
-          "pct": 2.749423
-        },
-        {
-          "name": "LG Electronics India Ltd",
-          "pct": 2.716669
-        },
-        {
-          "name": "Reliance Industries Ltd",
-          "pct": 2.541155
-        },
-        {
-          "name": "Bharti Airtel Ltd",
-          "pct": 2.392182
-        },
-        {
-          "name": "One97 Communications Ltd",
-          "pct": 2.331099
-        }
-      ],
-      "sectors": [
-        {
-          "name": "Financial service activities, except insurance and pension funding",
-          "pct": 14.979415
-        },
-        {
-          "name": "Information service activities",
-          "pct": 8.49442
-        },
-        {
-          "name": "Manufacture of motor vehicles, trailers and semi-trailers",
-          "pct": 7.813359
+          "name": "Manufacture of coke and refined petroleum products",
+          "pct": 4.701056
         },
         {
           "name": "Manufacture of machinery and equipment n.e.c.",
-          "pct": 6.483195
+          "pct": 4.606464
         },
         {
-          "name": "Manufacture of electrical equipment",
-          "pct": 5.664697
-        },
-        {
-          "name": "Manufacture of computer, electronic and optical products",
-          "pct": 5.664057
-        },
-        {
-          "name": "Other financial activities",
-          "pct": 5.453534
+          "name": "Manufacture of Basic Metals",
+          "pct": 4.265368
         },
         {
           "name": "Manufacture of pharmaceuticals,medicinal chemical and botanical products",
-          "pct": 4.721393
+          "pct": 4.126872
         },
         {
-          "name": "Manufacture of beverages",
-          "pct": 3.903459
-        },
-        {
-          "name": "Retail trade, except of motor vehicles and motorcycles",
-          "pct": 3.042775
+          "name": "Warehousing and support activities for transportation",
+          "pct": 3.456884
         },
         {
           "name": "Others",
-          "pct": 33.779696
+          "pct": 32.537371
         }
       ],
       "returns": {
         "1_month": {
-          "nav": 64.8467,
-          "change_pct": -3.164078
+          "nav": 65.9434,
+          "change_pct": -0.439164
         },
         "3_months": {
-          "nav": 66.8065,
-          "change_pct": -6.004805
+          "nav": 68.3992,
+          "change_pct": -4.01379
         },
         "6_months": {
-          "nav": 62.2114,
-          "change_pct": 0.937931
+          "nav": 64.1421,
+          "change_pct": 2.356798
         },
         "1_year": {
-          "nav": 64.0235,
-          "change_pct": -1.918983
+          "nav": 64.7759,
+          "change_pct": 1.355288
         },
         "2_years": {
-          "nav": 59.9677,
-          "change_pct": 2.330122
+          "nav": 63.7703,
+          "change_pct": 1.466038
         },
         "3_years": {
-          "nav": 41.7853,
-          "change_pct": 14.542577
+          "nav": 45.6215,
+          "change_pct": 12.900735
         },
         "4_years": {
-          "nav": 34.2967,
-          "change_pct": 16.323647
+          "nav": 38.1187,
+          "change_pct": 14.559325
         },
         "5_years": {
-          "nav": 31.9015,
-          "change_pct": 14.504526
+          "nav": 34.7665,
+          "change_pct": 13.558535
         },
         "since_inception": {
           "nav": 9.9996,
-          "change_pct": 18.042331
+          "change_pct": 18.517744
         }
       },
       "benchmark_returns": {
@@ -718,6 +178,726 @@
         "since_inception": {
           "nav": 3426.34,
           "change_pct": 10.790983
+        }
+      }
+    },
+    "WLI": {
+      "month": "202610",
+      "sfin": "ULIF 012 04/01/07 WLI 110",
+      "official_name": "WHOLE LIFE INCOME FUND",
+      "manager": "Mr. Pankaj Agarwal",
+      "objective": "The primary investment objective of the Fund is to generate income through investing in a range of debt and money market instruments of various maturities with a view to maximizing the optimal balance between yield, safety and liquidity. The Fund will have no investments in equity or equity linked instruments at any point in time",
+      "type": "Debt",
+      "risk": "Medium",
+      "aum_cr": 809.774519,
+      "benchmark": "CRISIL Composite Bond Fund Index - 100%",
+      "asset_mix": {
+        "equity_pct": 0.0,
+        "debt_pct": 77.328871,
+        "mmi_others_pct": 22.671129
+      },
+      "holdings": [
+        {
+          "name": "7.06% Gsec 10-04-2028",
+          "pct": 5.510816
+        },
+        {
+          "name": "7.48% NABARD 15-09-2028",
+          "pct": 4.176561
+        },
+        {
+          "name": "8.00% HDFC Bank Ltd 27-07-2032",
+          "pct": 4.093519
+        },
+        {
+          "name": "7.51% State Bank of India 06-12-2032",
+          "pct": 4.057397
+        },
+        {
+          "name": "7.24% Gsec 18-08-2055",
+          "pct": 4.015377
+        },
+        {
+          "name": "6.90% Gsec 15-04-2065",
+          "pct": 3.665612
+        },
+        {
+          "name": "7.80% HDFC Bank Ltd 06-09-2032",
+          "pct": 2.668001
+        },
+        {
+          "name": "0.00% Gsec 25-May-2030",
+          "pct": 2.4301
+        },
+        {
+          "name": "7.71% LIC Housing Finance Ltd 09-05-2033",
+          "pct": 1.834405
+        },
+        {
+          "name": "7.63% Kotak Bank Ltd 01-12-2029",
+          "pct": 1.816874
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Financial service activities, except insurance and pension funding",
+          "pct": 40.711357
+        },
+        {
+          "name": "Central Government Securities",
+          "pct": 38.159752
+        },
+        {
+          "name": "State Government Securities",
+          "pct": 2.472416
+        },
+        {
+          "name": "Telecommunications",
+          "pct": 2.058161
+        },
+        {
+          "name": "0",
+          "pct": 0.0
+        },
+        {
+          "name": "0",
+          "pct": 0.0
+        },
+        {
+          "name": "0",
+          "pct": 0.0
+        },
+        {
+          "name": "0",
+          "pct": 0.0
+        },
+        {
+          "name": "0",
+          "pct": 0.0
+        },
+        {
+          "name": "0",
+          "pct": 0.0
+        },
+        {
+          "name": "Others",
+          "pct": 16.598314
+        }
+      ],
+      "returns": {
+        "1_month": {
+          "nav": 42.1786,
+          "change_pct": -0.619508
+        },
+        "3_months": {
+          "nav": 42.3672,
+          "change_pct": -1.061906
+        },
+        "6_months": {
+          "nav": 41.225,
+          "change_pct": 1.679321
+        },
+        "1_year": {
+          "nav": 40.9827,
+          "change_pct": 2.280474
+        },
+        "2_years": {
+          "nav": 38.2681,
+          "change_pct": 4.65939
+        },
+        "3_years": {
+          "nav": 34.6182,
+          "change_pct": 6.585045
+        },
+        "4_years": {
+          "nav": 32.6171,
+          "change_pct": 6.472387
+        },
+        "5_years": {
+          "nav": 32.0136,
+          "change_pct": 5.538704
+        },
+        "since_inception": {
+          "nav": 10.0,
+          "change_pct": 7.529001
+        }
+      },
+      "benchmark_returns": {
+        "1_month": {
+          "nav": 5235.2364,
+          "change_pct": -0.712961
+        },
+        "3_months": {
+          "nav": 5259.9425,
+          "change_pct": -1.179315
+        },
+        "6_months": {
+          "nav": 5121.7667,
+          "change_pct": 1.486684
+        },
+        "1_year": {
+          "nav": 5077.4427,
+          "change_pct": 2.372622
+        },
+        "2_years": {
+          "nav": 4732.08,
+          "change_pct": 4.806541
+        },
+        "3_years": {
+          "nav": 4314.5906,
+          "change_pct": 6.405258
+        },
+        "4_years": {
+          "nav": 4019.0171,
+          "change_pct": 6.641747
+        },
+        "5_years": {
+          "nav": 3962.3492,
+          "change_pct": 5.578435
+        },
+        "since_inception": {
+          "nav": 1301.73,
+          "change_pct": 7.26489
+        }
+      }
+    },
+    "WLS": {
+      "month": "202610",
+      "sfin": "ULIF 011 04/01/07 WLS 110",
+      "official_name": "WHOLE LIFE STABLE GROWTH FUND",
+      "manager": "Mr. Nimesh Mistry & Mr. Agraj Shah & Mr. Pankaj Agarwal",
+      "objective": "The primary investment objective of the fund is to provide reasonable returns with low to medium risk",
+      "type": "Hybrid",
+      "risk": "Medium",
+      "aum_cr": 285.095822,
+      "benchmark": "Nifty 50 - 40%, CRISIL Composite Bond Fund Index - 60%",
+      "asset_mix": {
+        "equity_pct": 41.602543,
+        "debt_pct": 53.247509,
+        "mmi_others_pct": 5.149948
+      },
+      "holdings": [
+        {
+          "name": "7.32% Gsec 13-11-2030",
+          "pct": 6.803811
+        },
+        {
+          "name": "6.48% Gsec 06-10-2035",
+          "pct": 5.904707
+        },
+        {
+          "name": "6.68% Gsec 07-07-2040",
+          "pct": 5.808482
+        },
+        {
+          "name": "6.01% Gsec 21-07-2030",
+          "pct": 5.065044
+        },
+        {
+          "name": "7.06% Gsec 10-04-2028",
+          "pct": 5.029143
+        },
+        {
+          "name": "Reliance Industries Ltd",
+          "pct": 3.178005
+        },
+        {
+          "name": "7.10% Gsec 08-04-2034",
+          "pct": 2.989642
+        },
+        {
+          "name": "BSE Ltd",
+          "pct": 2.982468
+        },
+        {
+          "name": "7.18% Gsec 14-08-2033",
+          "pct": 2.203055
+        },
+        {
+          "name": "Bharti Airtel Ltd",
+          "pct": 2.129564
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Central Government Securities",
+          "pct": 46.094747
+        },
+        {
+          "name": "Financial service activities, except insurance and pension funding",
+          "pct": 9.511062
+        },
+        {
+          "name": "Manufacture of pharmaceuticals,medicinal chemical and botanical products",
+          "pct": 3.9699
+        },
+        {
+          "name": "State Government Securities",
+          "pct": 3.899297
+        },
+        {
+          "name": "Manufacture of coke and refined petroleum products",
+          "pct": 3.178005
+        },
+        {
+          "name": "Other financial activities",
+          "pct": 2.982468
+        },
+        {
+          "name": "Telecommunications",
+          "pct": 2.618537
+        },
+        {
+          "name": "Computer programming, consultancy and related activities",
+          "pct": 2.430017
+        },
+        {
+          "name": "Manufacture of machinery and equipment n.e.c.",
+          "pct": 2.364207
+        },
+        {
+          "name": "Information service activities",
+          "pct": 1.941842
+        },
+        {
+          "name": "Others",
+          "pct": 21.009918
+        }
+      ],
+      "returns": {
+        "1_month": {
+          "nav": 66.4189,
+          "change_pct": -1.485722
+        },
+        "3_months": {
+          "nav": 67.8521,
+          "change_pct": -3.566581
+        },
+        "6_months": {
+          "nav": 65.6281,
+          "change_pct": -0.298653
+        },
+        "1_year": {
+          "nav": 65.9633,
+          "change_pct": -0.805296
+        },
+        "2_years": {
+          "nav": 61.156,
+          "change_pct": 3.436995
+        },
+        "3_years": {
+          "nav": 48.3164,
+          "change_pct": 10.636585
+        },
+        "4_years": {
+          "nav": 43.2707,
+          "change_pct": 10.891749
+        },
+        "5_years": {
+          "nav": 42.5966,
+          "change_pct": 8.964037
+        },
+        "since_inception": {
+          "nav": 10.0,
+          "change_pct": 9.954489
+        }
+      },
+      "benchmark_returns": {
+        "1_month": {
+          "nav": null,
+          "change_pct": 0.337283
+        },
+        "3_months": {
+          "nav": null,
+          "change_pct": -2.890204
+        },
+        "6_months": {
+          "nav": null,
+          "change_pct": -0.682233
+        },
+        "1_year": {
+          "nav": null,
+          "change_pct": -2.726944
+        },
+        "2_years": {
+          "nav": null,
+          "change_pct": 1.920254
+        },
+        "3_years": {
+          "nav": null,
+          "change_pct": 6.446792
+        },
+        "4_years": {
+          "nav": null,
+          "change_pct": 6.530254
+        },
+        "5_years": {
+          "nav": null,
+          "change_pct": 5.531322
+        },
+        "since_inception": {
+          "nav": null,
+          "change_pct": 7.996137
+        }
+      }
+    },
+    "ITT": {
+      "month": "202610",
+      "sfin": "ULIF 027 12/01/09 ITT 110",
+      "official_name": "TOP 200 FUND",
+      "manager": "Mr. Nimesh Mistry & Mr. Agraj Shah",
+      "objective": "The Top 200 fund will invest primarily in select stocks and equity linked instruments which are a part of BSE 200 Index with a focus on generating long term capital appreciation. The fund will not replicate the index but aim to attain performance better than the performance of the Index. As a defensive strategy arising out of market conditions, the scheme may also invest in debt and money market instruments.",
+      "type": "Equity",
+      "risk": "High",
+      "aum_cr": 3439.589665,
+      "benchmark": "S&P BSE 200 - 100%",
+      "asset_mix": {
+        "equity_pct": 92.176943,
+        "debt_pct": 0.0,
+        "mmi_others_pct": 7.823057
+      },
+      "holdings": [
+        {
+          "name": "ICICI Bank Ltd",
+          "pct": 4.470882
+        },
+        {
+          "name": "Reliance Industries Ltd",
+          "pct": 4.132424
+        },
+        {
+          "name": "BSE Ltd",
+          "pct": 3.268715
+        },
+        {
+          "name": "Ather Energy Ltd",
+          "pct": 2.939032
+        },
+        {
+          "name": "ETERNAL LIMITED",
+          "pct": 2.924491
+        },
+        {
+          "name": "Divis Laboratories Ltd",
+          "pct": 2.767644
+        },
+        {
+          "name": "One97 Communications Ltd",
+          "pct": 2.632387
+        },
+        {
+          "name": "HDFC Bank Ltd",
+          "pct": 2.582126
+        },
+        {
+          "name": "Larsen & Toubro Ltd",
+          "pct": 2.476383
+        },
+        {
+          "name": "Bharti Airtel Ltd",
+          "pct": 2.400283
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Financial service activities, except insurance and pension funding",
+          "pct": 14.971032
+        },
+        {
+          "name": "Information service activities",
+          "pct": 6.075661
+        },
+        {
+          "name": "Manufacture of computer, electronic and optical products",
+          "pct": 5.449357
+        },
+        {
+          "name": "Computer programming, consultancy and related activities",
+          "pct": 5.361815
+        },
+        {
+          "name": "Manufacture of coke and refined petroleum products",
+          "pct": 5.122513
+        },
+        {
+          "name": "Manufacture of electrical equipment",
+          "pct": 5.114153
+        },
+        {
+          "name": "Manufacture of Basic Metals",
+          "pct": 5.098515
+        },
+        {
+          "name": "Other financial activities",
+          "pct": 4.707773
+        },
+        {
+          "name": "Manufacture of pharmaceuticals,medicinal chemical and botanical products",
+          "pct": 4.547448
+        },
+        {
+          "name": "Warehousing and support activities for transportation",
+          "pct": 4.046025
+        },
+        {
+          "name": "Others",
+          "pct": 39.505708
+        }
+      ],
+      "returns": {
+        "1_month": {
+          "nav": 185.8076,
+          "change_pct": -1.931729
+        },
+        "3_months": {
+          "nav": 190.4838,
+          "change_pct": -4.339214
+        },
+        "6_months": {
+          "nav": 177.8179,
+          "change_pct": 2.474666
+        },
+        "1_year": {
+          "nav": 184.0942,
+          "change_pct": -1.018989
+        },
+        "2_years": {
+          "nav": 173.6653,
+          "change_pct": 2.4329
+        },
+        "3_years": {
+          "nav": 121.6247,
+          "change_pct": 14.425654
+        },
+        "4_years": {
+          "nav": 101.7543,
+          "change_pct": 15.680406
+        },
+        "5_years": {
+          "nav": 93.6146,
+          "change_pct": 14.248283
+        },
+        "since_inception": {
+          "nav": 10.0,
+          "change_pct": 17.70288
+        }
+      },
+      "benchmark_returns": {
+        "1_month": {
+          "nav": 10661.33,
+          "change_pct": -0.004221
+        },
+        "3_months": {
+          "nav": 11419.78,
+          "change_pct": -6.645487
+        },
+        "6_months": {
+          "nav": 11105.94,
+          "change_pct": -4.007405
+        },
+        "1_year": {
+          "nav": 11671.26,
+          "change_pct": -8.656992
+        },
+        "2_years": {
+          "nav": 11120.83,
+          "change_pct": -2.089803
+        },
+        "3_years": {
+          "nav": 8355.24,
+          "change_pct": 8.462108
+        },
+        "4_years": {
+          "nav": 7851.2,
+          "change_pct": 7.947914
+        },
+        "5_years": {
+          "nav": 7638.9,
+          "change_pct": 6.893783
+        },
+        "since_inception": {
+          "nav": 1091.37,
+          "change_pct": 13.653355
+        }
+      }
+    },
+    "RIF": {
+      "month": "202610",
+      "sfin": "ULIF 073 17/01/24 RIF 110",
+      "official_name": "RISING INDIA FUND",
+      "manager": "Mr. Nimesh Mistry & Mr. Agraj Shah & Mr. Pankaj Agarwal",
+      "objective": "The objective of the fund is to generate capital appreciation by investing predominantly in equity and equity-related securities with a focus to invest in growth stories across the Indian corporate landscape.",
+      "type": "Equity",
+      "risk": "High",
+      "aum_cr": 900.720197,
+      "benchmark": "NSE NIFTY 500",
+      "asset_mix": {
+        "equity_pct": 94.294531,
+        "debt_pct": 0.0,
+        "mmi_others_pct": 5.705469
+      },
+      "holdings": [
+        {
+          "name": "BSE Ltd",
+          "pct": 6.141874
+        },
+        {
+          "name": "Reliance Industries Ltd",
+          "pct": 3.935623
+        },
+        {
+          "name": "Syrma SGS Technology Ltd",
+          "pct": 3.46181
+        },
+        {
+          "name": "Torrent Pharmaceuticals Ltd",
+          "pct": 3.458718
+        },
+        {
+          "name": "GE Vernova T&D India Ltd",
+          "pct": 2.963227
+        },
+        {
+          "name": "Sudeep Pharma Ltd",
+          "pct": 2.44247
+        },
+        {
+          "name": "City Union Bank Ltd",
+          "pct": 2.378749
+        },
+        {
+          "name": "HDFC Bank Ltd",
+          "pct": 2.343114
+        },
+        {
+          "name": "Hindustan Aeronautics Ltd",
+          "pct": 2.191687
+        },
+        {
+          "name": "Radico Khaitan Ltd",
+          "pct": 2.060046
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Financial service activities, except insurance and pension funding",
+          "pct": 11.825119
+        },
+        {
+          "name": "Manufacture of machinery and equipment n.e.c.",
+          "pct": 10.436588
+        },
+        {
+          "name": "Manufacture of pharmaceuticals,medicinal chemical and botanical products",
+          "pct": 7.931889
+        },
+        {
+          "name": "Manufacture of motor vehicles, trailers and semi-trailers",
+          "pct": 7.574959
+        },
+        {
+          "name": "Information service activities",
+          "pct": 6.528414
+        },
+        {
+          "name": "Manufacture of electrical equipment",
+          "pct": 6.238002
+        },
+        {
+          "name": "Other financial activities",
+          "pct": 6.141874
+        },
+        {
+          "name": "Manufacture of computer, electronic and optical products",
+          "pct": 5.219692
+        },
+        {
+          "name": "Manufacture of Basic Metals",
+          "pct": 4.61112
+        },
+        {
+          "name": "Manufacture of chemicals and chemical products",
+          "pct": 4.527281
+        },
+        {
+          "name": "Others",
+          "pct": 28.965063
+        }
+      ],
+      "returns": {
+        "1_month": {
+          "nav": 12.606,
+          "change_pct": -3.823576
+        },
+        "3_months": {
+          "nav": 12.8419,
+          "change_pct": -5.590294
+        },
+        "6_months": {
+          "nav": 11.9207,
+          "change_pct": 1.705437
+        },
+        "1_year": {
+          "nav": 12.2355,
+          "change_pct": -0.911283
+        },
+        "2_years": {
+          "nav": 11.3224,
+          "change_pct": 3.479356
+        },
+        "3_years": {
+          "nav": 0.0,
+          "change_pct": null
+        },
+        "4_years": {
+          "nav": 0.0,
+          "change_pct": null
+        },
+        "5_years": {
+          "nav": 0.0,
+          "change_pct": null
+        },
+        "since_inception": {
+          "nav": 10.0,
+          "change_pct": 7.739811
+        }
+      },
+      "benchmark_returns": {
+        "1_month": {
+          "nav": 22072.1,
+          "change_pct": -0.798293
+        },
+        "3_months": {
+          "nav": 23460.7,
+          "change_pct": -6.669878
+        },
+        "6_months": {
+          "nav": 22683.55,
+          "change_pct": -3.47234
+        },
+        "1_year": {
+          "nav": 23710.4,
+          "change_pct": -7.65276
+        },
+        "2_years": {
+          "nav": 22689.35,
+          "change_pct": -1.764067
+        },
+        "3_years": {
+          "nav": null,
+          "change_pct": null
+        },
+        "4_years": {
+          "nav": null,
+          "change_pct": null
+        },
+        "5_years": {
+          "nav": null,
+          "change_pct": null
+        },
+        "since_inception": {
+          "nav": 20255.15,
+          "change_pct": 3.060749
         }
       }
     },
@@ -901,6 +1081,906 @@
         }
       }
     },
+    "DAF": {
+      "month": "202610",
+      "sfin": "ULIF 066 12/09/22 DAF 110",
+      "official_name": "DYNAMIC ADVANTAGE FUND",
+      "manager": "Mr. Nimesh Mistry & Mr. Agraj Shah & Mr. Pankaj Agarwal",
+      "objective": "The primary investment objective of the Fund is to generate stable returns by investing in fixed income securities having shorter maturity periods. Under normal circumstances, the average maturity of the Fund may be in the range of 1-3 years.",
+      "type": "Hybrid",
+      "risk": "Medium",
+      "aum_cr": 358.417399,
+      "benchmark": "Nifty 50 - 50%, CRISIL Composite Bond Fund Index - 50%",
+      "asset_mix": {
+        "equity_pct": 63.6768,
+        "debt_pct": 32.843995,
+        "mmi_others_pct": 3.479205
+      },
+      "holdings": [
+        {
+          "name": "6.01% Gsec 21-07-2030",
+          "pct": 5.371849
+        },
+        {
+          "name": "Reliance Industries Ltd",
+          "pct": 4.429038
+        },
+        {
+          "name": "6.48% Gsec 06-10-2035",
+          "pct": 4.108321
+        },
+        {
+          "name": "7.18% Gsec 14-08-2033",
+          "pct": 3.524768
+        },
+        {
+          "name": "Bharti Airtel Ltd",
+          "pct": 3.17247
+        },
+        {
+          "name": "Infosys Ltd",
+          "pct": 3.012544
+        },
+        {
+          "name": "BSE Ltd",
+          "pct": 2.982716
+        },
+        {
+          "name": "7.06% Gsec 10-04-2028",
+          "pct": 2.890829
+        },
+        {
+          "name": "6.90% Gsec 15-04-2065",
+          "pct": 2.829301
+        },
+        {
+          "name": "ETERNAL LIMITED",
+          "pct": 2.219503
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Central Government Securities",
+          "pct": 31.859886
+        },
+        {
+          "name": "Financial service activities, except insurance and pension funding",
+          "pct": 12.347448
+        },
+        {
+          "name": "Manufacture of pharmaceuticals,medicinal chemical and botanical products",
+          "pct": 6.179794
+        },
+        {
+          "name": "Telecommunications",
+          "pct": 5.144893
+        },
+        {
+          "name": "Manufacture of coke and refined petroleum products",
+          "pct": 4.429038
+        },
+        {
+          "name": "Computer programming, consultancy and related activities",
+          "pct": 4.03874
+        },
+        {
+          "name": "Manufacture of machinery and equipment n.e.c.",
+          "pct": 3.814522
+        },
+        {
+          "name": "Information service activities",
+          "pct": 3.456978
+        },
+        {
+          "name": "Other financial activities",
+          "pct": 2.982716
+        },
+        {
+          "name": "Manufacture of motor vehicles, trailers and semi-trailers",
+          "pct": 2.743057
+        },
+        {
+          "name": "Others",
+          "pct": 23.002929
+        }
+      ],
+      "returns": {
+        "1_month": {
+          "nav": 16.0659,
+          "change_pct": -1.346952
+        },
+        "3_months": {
+          "nav": 16.4291,
+          "change_pct": -3.527886
+        },
+        "6_months": {
+          "nav": 15.862,
+          "change_pct": -0.078805
+        },
+        "1_year": {
+          "nav": 16.2619,
+          "change_pct": -2.535989
+        },
+        "2_years": {
+          "nav": 15.211,
+          "change_pct": 2.077236
+        },
+        "3_years": {
+          "nav": 11.3461,
+          "change_pct": 11.786576
+        },
+        "4_years": {
+          "nav": 0.0,
+          "change_pct": null
+        },
+        "5_years": {
+          "nav": 0.0,
+          "change_pct": null
+        },
+        "since_inception": {
+          "nav": 10.0,
+          "change_pct": 13.703047
+        }
+      },
+      "benchmark_returns": {
+        "1_month": {
+          "nav": null,
+          "change_pct": 0.599844
+        },
+        "3_months": {
+          "nav": null,
+          "change_pct": -3.317926
+        },
+        "6_months": {
+          "nav": null,
+          "change_pct": -1.224463
+        },
+        "1_year": {
+          "nav": null,
+          "change_pct": -4.001835
+        },
+        "2_years": {
+          "nav": null,
+          "change_pct": 1.198682
+        },
+        "3_years": {
+          "nav": null,
+          "change_pct": 6.457176
+        },
+        "4_years": {
+          "nav": null,
+          "change_pct": null
+        },
+        "5_years": {
+          "nav": NaN,
+          "change_pct": NaN
+        },
+        "since_inception": {
+          "nav": NaN,
+          "change_pct": 7.310338
+        }
+      }
+    },
+    "WLE": {
+      "month": "202610",
+      "sfin": "ULIF 009 04/01/07 WLE 110",
+      "official_name": "WHOLE LIFE MID CAP EQUITY FUND",
+      "manager": "Mr. Nitin Bansal & Mr. Shashank Khetawat",
+      "objective": "The primary investment objective of the Fund is to generate long term capital appreciation from a portfolio that is invested predominantly in Mid Cap Equity and Mid Cap Equity linked securities.Investments in large cap equity shares will be restricted to not more than 20%.",
+      "type": "Equity",
+      "risk": "High",
+      "aum_cr": 11648.160579,
+      "benchmark": "Nifty Midcap 100-100%",
+      "asset_mix": {
+        "equity_pct": 95.55186,
+        "debt_pct": 0.0,
+        "mmi_others_pct": 4.44814
+      },
+      "holdings": [
+        {
+          "name": "One97 Communications Ltd",
+          "pct": 5.975514
+        },
+        {
+          "name": "BSE Ltd",
+          "pct": 5.746335
+        },
+        {
+          "name": "Radico Khaitan Ltd",
+          "pct": 3.959378
+        },
+        {
+          "name": "Divis Laboratories Ltd",
+          "pct": 3.698717
+        },
+        {
+          "name": "ETERNAL LIMITED",
+          "pct": 3.200249
+        },
+        {
+          "name": "The Indian Hotels Company Ltd",
+          "pct": 3.170341
+        },
+        {
+          "name": "Dixon Technologies India Ltd",
+          "pct": 2.895497
+        },
+        {
+          "name": "Shriram Finance Limited",
+          "pct": 2.579776
+        },
+        {
+          "name": "The Federal Bank Ltd",
+          "pct": 2.571751
+        },
+        {
+          "name": "AU Small Finance Bank Ltd",
+          "pct": 2.562618
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Financial service activities, except insurance and pension funding",
+          "pct": 16.57367
+        },
+        {
+          "name": "Information service activities",
+          "pct": 9.175763
+        },
+        {
+          "name": "Computer programming, consultancy and related activities",
+          "pct": 6.987483
+        },
+        {
+          "name": "Other financial activities",
+          "pct": 5.746335
+        },
+        {
+          "name": "Scientific research and development",
+          "pct": 5.399663
+        },
+        {
+          "name": "Manufacture of motor vehicles, trailers and semi-trailers",
+          "pct": 4.950152
+        },
+        {
+          "name": "Warehousing and support activities for transportation",
+          "pct": 4.366882
+        },
+        {
+          "name": "Manufacture of electrical equipment",
+          "pct": 4.14643
+        },
+        {
+          "name": "Manufacture of computer, electronic and optical products",
+          "pct": 3.968747
+        },
+        {
+          "name": "Manufacture of beverages",
+          "pct": 3.959378
+        },
+        {
+          "name": "Others",
+          "pct": 34.725497
+        }
+      ],
+      "returns": {
+        "1_month": {
+          "nav": 172.8476,
+          "change_pct": -2.041972
+        },
+        "3_months": {
+          "nav": 180.9253,
+          "change_pct": -6.415465
+        },
+        "6_months": {
+          "nav": 165.7573,
+          "change_pct": 2.148201
+        },
+        "1_year": {
+          "nav": 163.2761,
+          "change_pct": 3.70048
+        },
+        "2_years": {
+          "nav": 153.6796,
+          "change_pct": 4.964776
+        },
+        "3_years": {
+          "nav": 105.342,
+          "change_pct": 17.138756
+        },
+        "4_years": {
+          "nav": 87.4184,
+          "change_pct": 17.970965
+        },
+        "5_years": {
+          "nav": 84.4574,
+          "change_pct": 14.924636
+        },
+        "since_inception": {
+          "nav": 10.0,
+          "change_pct": 15.346454
+        }
+      },
+      "benchmark_returns": {
+        "1_month": {
+          "nav": 59332.05,
+          "change_pct": -3.422771
+        },
+        "3_months": {
+          "nav": 62915.3,
+          "change_pct": -8.923187
+        },
+        "6_months": {
+          "nav": 59784.85,
+          "change_pct": -4.15423
+        },
+        "1_year": {
+          "nav": 59825.9,
+          "change_pct": -4.219995
+        },
+        "2_years": {
+          "nav": 56112.85,
+          "change_pct": 1.053389
+        },
+        "3_years": {
+          "nav": 38876.95,
+          "change_pct": 13.803941
+        },
+        "4_years": {
+          "nav": 31432.3,
+          "change_pct": 16.197553
+        },
+        "5_years": {
+          "nav": 30469.55,
+          "change_pct": 13.464397
+        },
+        "since_inception": {
+          "nav": 5066.3,
+          "change_pct": 13.021634
+        }
+      }
+    },
+    "MIF": {
+      "month": "202610",
+      "sfin": "ULIF 075 09/05/24 MIF 110",
+      "official_name": "MIDCAP MOMENTUM INDEX FUND",
+      "manager": "Mr.Nimesh Mistry; Mr. Aman Saraf & Mr. Pankaj Agarwal",
+      "objective": "The primary investment objective of the Fund is to generate capital appreciation in the long term by investing in a portfolio of stocks indexed to the Nifty Midcap 150 Momentum 50 Index Fund. The fund will invest 80%-100% in Equity and Equity related instruments and 0%-20% in Debt Cash and Money Market Securities",
+      "type": "Equity",
+      "risk": "High",
+      "aum_cr": 883.730976,
+      "benchmark": "Nifty Midcap 150 Momentum 50 Index - 100%",
+      "asset_mix": {
+        "equity_pct": 99.103794,
+        "debt_pct": 0.0,
+        "mmi_others_pct": 0.896206
+      },
+      "holdings": [
+        {
+          "name": "Laurus Labs Ltd",
+          "pct": 8.643273
+        },
+        {
+          "name": "MCX of India Ltd",
+          "pct": 5.865642
+        },
+        {
+          "name": "The Federal Bank Ltd",
+          "pct": 4.988664
+        },
+        {
+          "name": "BSE Ltd",
+          "pct": 4.71935
+        },
+        {
+          "name": "GE Vernova T&D India Ltd",
+          "pct": 4.157372
+        },
+        {
+          "name": "Hitachi Energy India Ltd.",
+          "pct": 3.182351
+        },
+        {
+          "name": "National Aluminium Co. Ltd",
+          "pct": 3.003009
+        },
+        {
+          "name": "Polycab India Ltd",
+          "pct": 2.979434
+        },
+        {
+          "name": "AU Small Finance Bank Ltd",
+          "pct": 2.322198
+        },
+        {
+          "name": "Marico Ltd",
+          "pct": 2.292969
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Financial service activities, except insurance and pension funding",
+          "pct": 16.596515
+        },
+        {
+          "name": "Manufacture of electrical equipment",
+          "pct": 11.811107
+        },
+        {
+          "name": "Other financial activities",
+          "pct": 10.584992
+        },
+        {
+          "name": "Scientific research and development",
+          "pct": 8.643273
+        },
+        {
+          "name": "Manufacture of pharmaceuticals,medicinal chemical and botanical products",
+          "pct": 8.592061
+        },
+        {
+          "name": "Manufacture of Basic Metals",
+          "pct": 6.57705
+        },
+        {
+          "name": "Manufacture of fabricated metal products, except machinery and equipment",
+          "pct": 5.317279
+        },
+        {
+          "name": "Telecommunications",
+          "pct": 5.041595
+        },
+        {
+          "name": "Civil engineering",
+          "pct": 4.214144
+        },
+        {
+          "name": "Manufacture of food products",
+          "pct": 2.292969
+        },
+        {
+          "name": "Others",
+          "pct": 20.329013
+        }
+      ],
+      "returns": {
+        "1_month": {
+          "nav": 9.4147,
+          "change_pct": -2.178508
+        },
+        "3_months": {
+          "nav": 9.7513,
+          "change_pct": -5.555157
+        },
+        "6_months": {
+          "nav": 9.4874,
+          "change_pct": -2.928094
+        },
+        "1_year": {
+          "nav": 9.6827,
+          "change_pct": -4.886034
+        },
+        "2_years": {
+          "nav": 9.8583,
+          "change_pct": -3.346103
+        },
+        "3_years": {
+          "nav": 0.0,
+          "change_pct": null
+        },
+        "4_years": {
+          "nav": 0.0,
+          "change_pct": null
+        },
+        "5_years": {
+          "nav": 0.0,
+          "change_pct": null
+        },
+        "since_inception": {
+          "nav": 10.0,
+          "change_pct": -3.418626
+        }
+      },
+      "benchmark_returns": {
+        "1_month": {
+          "nav": 60773.1,
+          "change_pct": -2.14511
+        },
+        "3_months": {
+          "nav": 62913.45,
+          "change_pct": -5.474187
+        },
+        "6_months": {
+          "nav": 61128.35,
+          "change_pct": -2.713798
+        },
+        "1_year": {
+          "nav": 61909.0,
+          "change_pct": -3.940542
+        },
+        "2_years": {
+          "nav": 63043.1,
+          "change_pct": -2.875638
+        },
+        "3_years": {
+          "nav": 0.0,
+          "change_pct": null
+        },
+        "4_years": {
+          "nav": 0.0,
+          "change_pct": null
+        },
+        "5_years": {
+          "nav": 0.0,
+          "change_pct": null
+        },
+        "since_inception": {
+          "nav": 63890.5,
+          "change_pct": -2.983904
+        }
+      }
+    },
+    "ICF": {
+      "month": "202610",
+      "sfin": "ULIF 061 15/07/14 ICF 110",
+      "official_name": "INDIA CONSUMPTION FUND",
+      "manager": "Mr. Nimesh Mistry & Mr. Agraj Shah",
+      "objective": "The primary investment objective of the Fund is to generate capital appreciation in the long term by investing in a diversified portfolio of companies which would benefit from India?s Domestic Consumption growth story. The India Consumption Fund could provide an investment opportunity in the theme of rising consumption power in India for long term returns",
+      "type": "Equity",
+      "risk": "High",
+      "aum_cr": 2773.20083,
+      "benchmark": "S&P BSE 200 - 100%",
+      "asset_mix": {
+        "equity_pct": 95.588055,
+        "debt_pct": 0.0,
+        "mmi_others_pct": 4.411945
+      },
+      "holdings": [
+        {
+          "name": "BSE Ltd",
+          "pct": 4.748722
+        },
+        {
+          "name": "ETERNAL LIMITED",
+          "pct": 4.713109
+        },
+        {
+          "name": "HDFC Bank Ltd",
+          "pct": 4.475801
+        },
+        {
+          "name": "GE Vernova T&D India Ltd",
+          "pct": 2.948028
+        },
+        {
+          "name": "Radico Khaitan Ltd",
+          "pct": 2.891724
+        },
+        {
+          "name": "Titan Company Ltd",
+          "pct": 2.749423
+        },
+        {
+          "name": "LG Electronics India Ltd",
+          "pct": 2.716669
+        },
+        {
+          "name": "Reliance Industries Ltd",
+          "pct": 2.541155
+        },
+        {
+          "name": "Bharti Airtel Ltd",
+          "pct": 2.392182
+        },
+        {
+          "name": "One97 Communications Ltd",
+          "pct": 2.331099
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Financial service activities, except insurance and pension funding",
+          "pct": 14.979415
+        },
+        {
+          "name": "Information service activities",
+          "pct": 8.49442
+        },
+        {
+          "name": "Manufacture of motor vehicles, trailers and semi-trailers",
+          "pct": 7.813359
+        },
+        {
+          "name": "Manufacture of machinery and equipment n.e.c.",
+          "pct": 6.483195
+        },
+        {
+          "name": "Manufacture of electrical equipment",
+          "pct": 5.664697
+        },
+        {
+          "name": "Manufacture of computer, electronic and optical products",
+          "pct": 5.664057
+        },
+        {
+          "name": "Other financial activities",
+          "pct": 5.453534
+        },
+        {
+          "name": "Manufacture of pharmaceuticals,medicinal chemical and botanical products",
+          "pct": 4.721393
+        },
+        {
+          "name": "Manufacture of beverages",
+          "pct": 3.903459
+        },
+        {
+          "name": "Retail trade, except of motor vehicles and motorcycles",
+          "pct": 3.042775
+        },
+        {
+          "name": "Others",
+          "pct": 33.779696
+        }
+      ],
+      "returns": {
+        "1_month": {
+          "nav": 64.8467,
+          "change_pct": -3.164078
+        },
+        "3_months": {
+          "nav": 66.8065,
+          "change_pct": -6.004805
+        },
+        "6_months": {
+          "nav": 62.2114,
+          "change_pct": 0.937931
+        },
+        "1_year": {
+          "nav": 64.0235,
+          "change_pct": -1.918983
+        },
+        "2_years": {
+          "nav": 59.9677,
+          "change_pct": 2.330122
+        },
+        "3_years": {
+          "nav": 41.7853,
+          "change_pct": 14.542577
+        },
+        "4_years": {
+          "nav": 34.2967,
+          "change_pct": 16.323647
+        },
+        "5_years": {
+          "nav": 31.9015,
+          "change_pct": 14.504526
+        },
+        "since_inception": {
+          "nav": 9.9996,
+          "change_pct": 18.042331
+        }
+      },
+      "benchmark_returns": {
+        "1_month": {
+          "nav": 10661.33,
+          "change_pct": -0.004221
+        },
+        "3_months": {
+          "nav": 11419.78,
+          "change_pct": -6.645487
+        },
+        "6_months": {
+          "nav": 11105.94,
+          "change_pct": -4.007405
+        },
+        "1_year": {
+          "nav": 11671.26,
+          "change_pct": -8.656992
+        },
+        "2_years": {
+          "nav": 11120.83,
+          "change_pct": -2.089803
+        },
+        "3_years": {
+          "nav": 8355.24,
+          "change_pct": 8.462108
+        },
+        "4_years": {
+          "nav": 7851.2,
+          "change_pct": 7.947914
+        },
+        "5_years": {
+          "nav": 7638.9,
+          "change_pct": 6.893783
+        },
+        "since_inception": {
+          "nav": 3426.34,
+          "change_pct": 10.790983
+        }
+      }
+    },
+    "WLF": {
+      "month": "202610",
+      "sfin": "ULIF 013 04/01/07 WLF 110",
+      "official_name": "WHOLE LIFE SHORT TERM FIXED INCOME FUND",
+      "manager": "Mr. Pankaj Agarwal",
+      "objective": "The primary investment objective of the Fund is to generate stable returns by investing in fixed income securities having shorter maturity periods. Under normal circumstances, the average maturity of the Fund may be in the range of 1-3 years.",
+      "type": "Debt",
+      "risk": "Medium",
+      "aum_cr": 316.134006,
+      "benchmark": "CRISIL Short Term Bond Fund Index - 100%",
+      "asset_mix": {
+        "equity_pct": 0.0,
+        "debt_pct": 81.24458,
+        "mmi_others_pct": 18.75542
+      },
+      "holdings": [
+        {
+          "name": "7.06% Gsec 10-04-2028",
+          "pct": 8.19072
+        },
+        {
+          "name": "0.00% Gsec 31-Dec-2027",
+          "pct": 7.07412
+        },
+        {
+          "name": "8.10% Bajaj Finance Ltd. 08-01-2027",
+          "pct": 6.111141
+        },
+        {
+          "name": "7.02% Bajaj Housing Finance Ltd. 26-05-2028",
+          "pct": 6.096065
+        },
+        {
+          "name": "7.18% Sundaram Finance Ltd 16-05-2028",
+          "pct": 5.993473
+        },
+        {
+          "name": "8.75% Bharti Telecom Ltd 05-11-2028",
+          "pct": 5.51316
+        },
+        {
+          "name": "7.59% PFC Ltd. 17-01-2028",
+          "pct": 4.705094
+        },
+        {
+          "name": "7.44% REC Ltd. 29-02-2028",
+          "pct": 4.543418
+        },
+        {
+          "name": "7.77% HDFC Bank Ltd 28-06-2027",
+          "pct": 4.502612
+        },
+        {
+          "name": "7.48% NABARD 15-09-2028",
+          "pct": 4.501234
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Financial service activities, except insurance and pension funding",
+          "pct": 58.432047
+        },
+        {
+          "name": "Central Government Securities",
+          "pct": 24.147754
+        },
+        {
+          "name": "Telecommunications",
+          "pct": 5.51316
+        },
+        {
+          "name": "Electricity, gas, steam and air conditioning supply",
+          "pct": 0.941663
+        },
+        {
+          "name": "0",
+          "pct": 0.0
+        },
+        {
+          "name": "0",
+          "pct": 0.0
+        },
+        {
+          "name": "0",
+          "pct": 0.0
+        },
+        {
+          "name": "0",
+          "pct": 0.0
+        },
+        {
+          "name": "0",
+          "pct": 0.0
+        },
+        {
+          "name": "0",
+          "pct": 0.0
+        },
+        {
+          "name": "Others",
+          "pct": 10.965376
+        }
+      ],
+      "returns": {
+        "1_month": {
+          "nav": 37.5835,
+          "change_pct": 0.073703
+        },
+        "3_months": {
+          "nav": 37.3427,
+          "change_pct": 0.719016
+        },
+        "6_months": {
+          "nav": 36.6804,
+          "change_pct": 2.537595
+        },
+        "1_year": {
+          "nav": 35.9406,
+          "change_pct": 4.648225
+        },
+        "2_years": {
+          "nav": 33.3716,
+          "change_pct": 6.162242
+        },
+        "3_years": {
+          "nav": 31.0415,
+          "change_pct": 6.608418
+        },
+        "4_years": {
+          "nav": 29.1607,
+          "change_pct": 6.568735
+        },
+        "5_years": {
+          "nav": 28.4321,
+          "change_pct": 5.75518
+        },
+        "since_inception": {
+          "nav": 10.0,
+          "change_pct": 6.946207
+        }
+      },
+      "benchmark_returns": {
+        "1_month": {
+          "nav": 5423.2927,
+          "change_pct": -0.168838
+        },
+        "3_months": {
+          "nav": 5400.3772,
+          "change_pct": 0.254777
+        },
+        "6_months": {
+          "nav": 5298.5132,
+          "change_pct": 2.182176
+        },
+        "1_year": {
+          "nav": 5192.2532,
+          "change_pct": 4.273345
+        },
+        "2_years": {
+          "nav": 4805.8841,
+          "change_pct": 6.13972
+        },
+        "3_years": {
+          "nav": 4443.9549,
+          "change_pct": 6.803752
+        },
+        "4_years": {
+          "nav": 4138.1724,
+          "change_pct": 6.949842
+        },
+        "5_years": {
+          "nav": 4021.3024,
+          "change_pct": 6.128613
+        },
+        "since_inception": {
+          "nav": 1286.08,
+          "change_pct": 7.558955
+        }
+      }
+    },
     "ESG": {
       "month": "202610",
       "sfin": "ULIF 065 12/09/22 ESG 110",
@@ -1081,6 +2161,186 @@
         }
       }
     },
+    "WLA": {
+      "month": "202610",
+      "sfin": "ULIF 010 04/01/07 WLA 110",
+      "official_name": "WHOLE LIFE AGGRESSIVE GROWTH FUND",
+      "manager": "Mr. Nimesh Mistry & Mr. Agraj Shah & Mr. Pankaj Agarwal",
+      "objective": "The primary investment objective of the fund is to maximize the returns with medium to high risk.",
+      "type": "Hybrid",
+      "risk": "Medium",
+      "aum_cr": 878.613917,
+      "benchmark": "Nifty 50 - 65%, CRISIL Composite Bond Fund Index -35%",
+      "asset_mix": {
+        "equity_pct": 68.120833,
+        "debt_pct": 29.640081,
+        "mmi_others_pct": 2.239087
+      },
+      "holdings": [
+        {
+          "name": "Reliance Industries Ltd",
+          "pct": 5.120918
+        },
+        {
+          "name": "6.01% Gsec 21-07-2030",
+          "pct": 4.930572
+        },
+        {
+          "name": "BSE Ltd",
+          "pct": 4.806207
+        },
+        {
+          "name": "6.48% Gsec 06-10-2035",
+          "pct": 3.846516
+        },
+        {
+          "name": "Bharti Airtel Ltd",
+          "pct": 3.519312
+        },
+        {
+          "name": "6.68% Gsec 07-07-2040",
+          "pct": 2.980017
+        },
+        {
+          "name": "Radico Khaitan Ltd",
+          "pct": 2.779805
+        },
+        {
+          "name": "7.32% Gsec 13-11-2030",
+          "pct": 2.705155
+        },
+        {
+          "name": "Infosys Ltd",
+          "pct": 2.567698
+        },
+        {
+          "name": "Ajanta Pharma Ltd",
+          "pct": 1.927453
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Central Government Securities",
+          "pct": 25.556568
+        },
+        {
+          "name": "Financial service activities, except insurance and pension funding",
+          "pct": 12.265735
+        },
+        {
+          "name": "Manufacture of pharmaceuticals,medicinal chemical and botanical products",
+          "pct": 7.598094
+        },
+        {
+          "name": "Manufacture of coke and refined petroleum products",
+          "pct": 5.120918
+        },
+        {
+          "name": "Other financial activities",
+          "pct": 4.806207
+        },
+        {
+          "name": "Telecommunications",
+          "pct": 4.301663
+        },
+        {
+          "name": "Manufacture of machinery and equipment n.e.c.",
+          "pct": 3.978224
+        },
+        {
+          "name": "Computer programming, consultancy and related activities",
+          "pct": 3.583073
+        },
+        {
+          "name": "Other manufacturing",
+          "pct": 2.934341
+        },
+        {
+          "name": "Manufacture of motor vehicles, trailers and semi-trailers",
+          "pct": 2.843455
+        },
+        {
+          "name": "Others",
+          "pct": 27.011721
+        }
+      ],
+      "returns": {
+        "1_month": {
+          "nav": 101.8513,
+          "change_pct": -0.817957
+        },
+        "3_months": {
+          "nav": 104.2427,
+          "change_pct": -3.093262
+        },
+        "6_months": {
+          "nav": 100.2118,
+          "change_pct": 0.804696
+        },
+        "1_year": {
+          "nav": 100.9008,
+          "change_pct": 0.116352
+        },
+        "2_years": {
+          "nav": 91.8425,
+          "change_pct": 4.876447
+        },
+        "3_years": {
+          "nav": 67.2657,
+          "change_pct": 14.516655
+        },
+        "4_years": {
+          "nav": 58.9426,
+          "change_pct": 14.417534
+        },
+        "5_years": {
+          "nav": 57.8825,
+          "change_pct": 11.781638
+        },
+        "since_inception": {
+          "nav": 10.0,
+          "change_pct": 12.38263
+        }
+      },
+      "benchmark_returns": {
+        "1_month": {
+          "nav": null,
+          "change_pct": 0.993686
+        },
+        "3_months": {
+          "nav": null,
+          "change_pct": -3.959509
+        },
+        "6_months": {
+          "nav": null,
+          "change_pct": -2.037807
+        },
+        "1_year": {
+          "nav": null,
+          "change_pct": -5.914172
+        },
+        "2_years": {
+          "nav": null,
+          "change_pct": 0.116325
+        },
+        "3_years": {
+          "nav": null,
+          "change_pct": 6.472751
+        },
+        "4_years": {
+          "nav": null,
+          "change_pct": 6.460572
+        },
+        "5_years": {
+          "nav": null,
+          "change_pct": 5.501875
+        },
+        "since_inception": {
+          "nav": null,
+          "change_pct": 8.498788
+        }
+      }
+    },
     "ITF": {
       "month": "202610",
       "sfin": "ULIF 026 12/01/09 ITF 110",
@@ -1258,186 +2518,6 @@
         "since_inception": {
           "nav": 2773.1,
           "change_pct": 12.628494
-        }
-      }
-    },
-    "ITT": {
-      "month": "202610",
-      "sfin": "ULIF 027 12/01/09 ITT 110",
-      "official_name": "TOP 200 FUND",
-      "manager": "Mr. Nimesh Mistry & Mr. Agraj Shah",
-      "objective": "The Top 200 fund will invest primarily in select stocks and equity linked instruments which are a part of BSE 200 Index with a focus on generating long term capital appreciation. The fund will not replicate the index but aim to attain performance better than the performance of the Index. As a defensive strategy arising out of market conditions, the scheme may also invest in debt and money market instruments.",
-      "type": "Equity",
-      "risk": "High",
-      "aum_cr": 3439.589665,
-      "benchmark": "S&P BSE 200 - 100%",
-      "asset_mix": {
-        "equity_pct": 92.176943,
-        "debt_pct": 0.0,
-        "mmi_others_pct": 7.823057
-      },
-      "holdings": [
-        {
-          "name": "ICICI Bank Ltd",
-          "pct": 4.470882
-        },
-        {
-          "name": "Reliance Industries Ltd",
-          "pct": 4.132424
-        },
-        {
-          "name": "BSE Ltd",
-          "pct": 3.268715
-        },
-        {
-          "name": "Ather Energy Ltd",
-          "pct": 2.939032
-        },
-        {
-          "name": "ETERNAL LIMITED",
-          "pct": 2.924491
-        },
-        {
-          "name": "Divis Laboratories Ltd",
-          "pct": 2.767644
-        },
-        {
-          "name": "One97 Communications Ltd",
-          "pct": 2.632387
-        },
-        {
-          "name": "HDFC Bank Ltd",
-          "pct": 2.582126
-        },
-        {
-          "name": "Larsen & Toubro Ltd",
-          "pct": 2.476383
-        },
-        {
-          "name": "Bharti Airtel Ltd",
-          "pct": 2.400283
-        }
-      ],
-      "sectors": [
-        {
-          "name": "Financial service activities, except insurance and pension funding",
-          "pct": 14.971032
-        },
-        {
-          "name": "Information service activities",
-          "pct": 6.075661
-        },
-        {
-          "name": "Manufacture of computer, electronic and optical products",
-          "pct": 5.449357
-        },
-        {
-          "name": "Computer programming, consultancy and related activities",
-          "pct": 5.361815
-        },
-        {
-          "name": "Manufacture of coke and refined petroleum products",
-          "pct": 5.122513
-        },
-        {
-          "name": "Manufacture of electrical equipment",
-          "pct": 5.114153
-        },
-        {
-          "name": "Manufacture of Basic Metals",
-          "pct": 5.098515
-        },
-        {
-          "name": "Other financial activities",
-          "pct": 4.707773
-        },
-        {
-          "name": "Manufacture of pharmaceuticals,medicinal chemical and botanical products",
-          "pct": 4.547448
-        },
-        {
-          "name": "Warehousing and support activities for transportation",
-          "pct": 4.046025
-        },
-        {
-          "name": "Others",
-          "pct": 39.505708
-        }
-      ],
-      "returns": {
-        "1_month": {
-          "nav": 185.8076,
-          "change_pct": -1.931729
-        },
-        "3_months": {
-          "nav": 190.4838,
-          "change_pct": -4.339214
-        },
-        "6_months": {
-          "nav": 177.8179,
-          "change_pct": 2.474666
-        },
-        "1_year": {
-          "nav": 184.0942,
-          "change_pct": -1.018989
-        },
-        "2_years": {
-          "nav": 173.6653,
-          "change_pct": 2.4329
-        },
-        "3_years": {
-          "nav": 121.6247,
-          "change_pct": 14.425654
-        },
-        "4_years": {
-          "nav": 101.7543,
-          "change_pct": 15.680406
-        },
-        "5_years": {
-          "nav": 93.6146,
-          "change_pct": 14.248283
-        },
-        "since_inception": {
-          "nav": 10.0,
-          "change_pct": 17.70288
-        }
-      },
-      "benchmark_returns": {
-        "1_month": {
-          "nav": 10661.33,
-          "change_pct": -0.004221
-        },
-        "3_months": {
-          "nav": 11419.78,
-          "change_pct": -6.645487
-        },
-        "6_months": {
-          "nav": 11105.94,
-          "change_pct": -4.007405
-        },
-        "1_year": {
-          "nav": 11671.26,
-          "change_pct": -8.656992
-        },
-        "2_years": {
-          "nav": 11120.83,
-          "change_pct": -2.089803
-        },
-        "3_years": {
-          "nav": 8355.24,
-          "change_pct": 8.462108
-        },
-        "4_years": {
-          "nav": 7851.2,
-          "change_pct": 7.947914
-        },
-        "5_years": {
-          "nav": 7638.9,
-          "change_pct": 6.893783
-        },
-        "since_inception": {
-          "nav": 1091.37,
-          "change_pct": 13.653355
         }
       }
     },
@@ -1801,726 +2881,6 @@
         }
       }
     },
-    "MCF": {
-      "month": "202610",
-      "sfin": "ULIF 060 15/07/14 MCF 110",
-      "official_name": "MULTI CAP FUND",
-      "manager": "Mr. Nitin Bansal & Mr. Shashank Khetawat",
-      "objective": "The primary investment objective of the Fund is to generate capital appreciation in the long term by investing in a diversified portfolio of Large Cap and Mid Cap companies. The allocation between Large Cap and Mid Cap companies will be largely a function of the relative valuations of Large Cap companies as against Mid Cap companies.",
-      "type": "Equity",
-      "risk": "High",
-      "aum_cr": 11716.783564,
-      "benchmark": "S&P BSE 200 - 100%",
-      "asset_mix": {
-        "equity_pct": 96.280939,
-        "debt_pct": 0.0,
-        "mmi_others_pct": 3.719061
-      },
-      "holdings": [
-        {
-          "name": "ICICI Bank Ltd",
-          "pct": 8.658878
-        },
-        {
-          "name": "One97 Communications Ltd",
-          "pct": 5.102561
-        },
-        {
-          "name": "ETERNAL LIMITED",
-          "pct": 5.004263
-        },
-        {
-          "name": "BSE Ltd",
-          "pct": 4.912685
-        },
-        {
-          "name": "State Bank of India",
-          "pct": 4.289577
-        },
-        {
-          "name": "Reliance Industries Ltd",
-          "pct": 3.389295
-        },
-        {
-          "name": "Syrma SGS Technology Ltd",
-          "pct": 2.959489
-        },
-        {
-          "name": "Mahindra and Mahindra Ltd",
-          "pct": 2.681616
-        },
-        {
-          "name": "Shriram Finance Limited",
-          "pct": 2.496795
-        },
-        {
-          "name": "Divis Laboratories Ltd",
-          "pct": 2.437666
-        }
-      ],
-      "sectors": [
-        {
-          "name": "Financial service activities, except insurance and pension funding",
-          "pct": 19.330416
-        },
-        {
-          "name": "Information service activities",
-          "pct": 10.106824
-        },
-        {
-          "name": "Other financial activities",
-          "pct": 6.421753
-        },
-        {
-          "name": "Manufacture of computer, electronic and optical products",
-          "pct": 5.289632
-        },
-        {
-          "name": "Computer programming, consultancy and related activities",
-          "pct": 5.157362
-        },
-        {
-          "name": "Manufacture of coke and refined petroleum products",
-          "pct": 4.701056
-        },
-        {
-          "name": "Manufacture of machinery and equipment n.e.c.",
-          "pct": 4.606464
-        },
-        {
-          "name": "Manufacture of Basic Metals",
-          "pct": 4.265368
-        },
-        {
-          "name": "Manufacture of pharmaceuticals,medicinal chemical and botanical products",
-          "pct": 4.126872
-        },
-        {
-          "name": "Warehousing and support activities for transportation",
-          "pct": 3.456884
-        },
-        {
-          "name": "Others",
-          "pct": 32.537371
-        }
-      ],
-      "returns": {
-        "1_month": {
-          "nav": 65.9434,
-          "change_pct": -0.439164
-        },
-        "3_months": {
-          "nav": 68.3992,
-          "change_pct": -4.01379
-        },
-        "6_months": {
-          "nav": 64.1421,
-          "change_pct": 2.356798
-        },
-        "1_year": {
-          "nav": 64.7759,
-          "change_pct": 1.355288
-        },
-        "2_years": {
-          "nav": 63.7703,
-          "change_pct": 1.466038
-        },
-        "3_years": {
-          "nav": 45.6215,
-          "change_pct": 12.900735
-        },
-        "4_years": {
-          "nav": 38.1187,
-          "change_pct": 14.559325
-        },
-        "5_years": {
-          "nav": 34.7665,
-          "change_pct": 13.558535
-        },
-        "since_inception": {
-          "nav": 9.9996,
-          "change_pct": 18.517744
-        }
-      },
-      "benchmark_returns": {
-        "1_month": {
-          "nav": 10661.33,
-          "change_pct": -0.004221
-        },
-        "3_months": {
-          "nav": 11419.78,
-          "change_pct": -6.645487
-        },
-        "6_months": {
-          "nav": 11105.94,
-          "change_pct": -4.007405
-        },
-        "1_year": {
-          "nav": 11671.26,
-          "change_pct": -8.656992
-        },
-        "2_years": {
-          "nav": 11120.83,
-          "change_pct": -2.089803
-        },
-        "3_years": {
-          "nav": 8355.24,
-          "change_pct": 8.462108
-        },
-        "4_years": {
-          "nav": 7851.2,
-          "change_pct": 7.947914
-        },
-        "5_years": {
-          "nav": 7638.9,
-          "change_pct": 6.893783
-        },
-        "since_inception": {
-          "nav": 3426.34,
-          "change_pct": 10.790983
-        }
-      }
-    },
-    "RIF": {
-      "month": "202610",
-      "sfin": "ULIF 073 17/01/24 RIF 110",
-      "official_name": "RISING INDIA FUND",
-      "manager": "Mr. Nimesh Mistry & Mr. Agraj Shah & Mr. Pankaj Agarwal",
-      "objective": "The objective of the fund is to generate capital appreciation by investing predominantly in equity and equity-related securities with a focus to invest in growth stories across the Indian corporate landscape.",
-      "type": "Equity",
-      "risk": "High",
-      "aum_cr": 900.720197,
-      "benchmark": "NSE NIFTY 500",
-      "asset_mix": {
-        "equity_pct": 94.294531,
-        "debt_pct": 0.0,
-        "mmi_others_pct": 5.705469
-      },
-      "holdings": [
-        {
-          "name": "BSE Ltd",
-          "pct": 6.141874
-        },
-        {
-          "name": "Reliance Industries Ltd",
-          "pct": 3.935623
-        },
-        {
-          "name": "Syrma SGS Technology Ltd",
-          "pct": 3.46181
-        },
-        {
-          "name": "Torrent Pharmaceuticals Ltd",
-          "pct": 3.458718
-        },
-        {
-          "name": "GE Vernova T&D India Ltd",
-          "pct": 2.963227
-        },
-        {
-          "name": "Sudeep Pharma Ltd",
-          "pct": 2.44247
-        },
-        {
-          "name": "City Union Bank Ltd",
-          "pct": 2.378749
-        },
-        {
-          "name": "HDFC Bank Ltd",
-          "pct": 2.343114
-        },
-        {
-          "name": "Hindustan Aeronautics Ltd",
-          "pct": 2.191687
-        },
-        {
-          "name": "Radico Khaitan Ltd",
-          "pct": 2.060046
-        }
-      ],
-      "sectors": [
-        {
-          "name": "Financial service activities, except insurance and pension funding",
-          "pct": 11.825119
-        },
-        {
-          "name": "Manufacture of machinery and equipment n.e.c.",
-          "pct": 10.436588
-        },
-        {
-          "name": "Manufacture of pharmaceuticals,medicinal chemical and botanical products",
-          "pct": 7.931889
-        },
-        {
-          "name": "Manufacture of motor vehicles, trailers and semi-trailers",
-          "pct": 7.574959
-        },
-        {
-          "name": "Information service activities",
-          "pct": 6.528414
-        },
-        {
-          "name": "Manufacture of electrical equipment",
-          "pct": 6.238002
-        },
-        {
-          "name": "Other financial activities",
-          "pct": 6.141874
-        },
-        {
-          "name": "Manufacture of computer, electronic and optical products",
-          "pct": 5.219692
-        },
-        {
-          "name": "Manufacture of Basic Metals",
-          "pct": 4.61112
-        },
-        {
-          "name": "Manufacture of chemicals and chemical products",
-          "pct": 4.527281
-        },
-        {
-          "name": "Others",
-          "pct": 28.965063
-        }
-      ],
-      "returns": {
-        "1_month": {
-          "nav": 12.606,
-          "change_pct": -3.823576
-        },
-        "3_months": {
-          "nav": 12.8419,
-          "change_pct": -5.590294
-        },
-        "6_months": {
-          "nav": 11.9207,
-          "change_pct": 1.705437
-        },
-        "1_year": {
-          "nav": 12.2355,
-          "change_pct": -0.911283
-        },
-        "2_years": {
-          "nav": 11.3224,
-          "change_pct": 3.479356
-        },
-        "3_years": {
-          "nav": 0.0,
-          "change_pct": null
-        },
-        "4_years": {
-          "nav": 0.0,
-          "change_pct": null
-        },
-        "5_years": {
-          "nav": 0.0,
-          "change_pct": null
-        },
-        "since_inception": {
-          "nav": 10.0,
-          "change_pct": 7.739811
-        }
-      },
-      "benchmark_returns": {
-        "1_month": {
-          "nav": 22072.1,
-          "change_pct": -0.798293
-        },
-        "3_months": {
-          "nav": 23460.7,
-          "change_pct": -6.669878
-        },
-        "6_months": {
-          "nav": 22683.55,
-          "change_pct": -3.47234
-        },
-        "1_year": {
-          "nav": 23710.4,
-          "change_pct": -7.65276
-        },
-        "2_years": {
-          "nav": 22689.35,
-          "change_pct": -1.764067
-        },
-        "3_years": {
-          "nav": null,
-          "change_pct": null
-        },
-        "4_years": {
-          "nav": null,
-          "change_pct": null
-        },
-        "5_years": {
-          "nav": null,
-          "change_pct": null
-        },
-        "since_inception": {
-          "nav": 20255.15,
-          "change_pct": 3.060749
-        }
-      }
-    },
-    "TSS": {
-      "month": "202610",
-      "sfin": "ULIF 035 16/10/09 TSS 110",
-      "official_name": "SUPER SELECT EQUITY FUND",
-      "manager": "Mr. Nimesh Mistry & Mr. Agraj Shah",
-      "objective": "The primary investment objective of the fund is to provide income distribution over a period of medium to long term while at all times emphasizing the importance of capital appreciation. The fund will invest significant amount in equity and equity linked instruments specifically excluding companies predominantly dealing in Gambling, Lotteries/Contests, Animal Produce, Liquor, Tobacco, Entertainment (Films, TV etc) Hotels, Banks and Financial Institutions",
-      "type": "Equity",
-      "risk": "High",
-      "aum_cr": 1145.847677,
-      "benchmark": "Nifty 500 Shariah - 100%",
-      "asset_mix": {
-        "equity_pct": 93.91927,
-        "debt_pct": 0.0,
-        "mmi_others_pct": 6.08073
-      },
-      "holdings": [
-        {
-          "name": "Syrma SGS Technology Ltd",
-          "pct": 7.875739
-        },
-        {
-          "name": "Shyam Metalics and Energy Ltd",
-          "pct": 4.942799
-        },
-        {
-          "name": "Infosys Ltd",
-          "pct": 4.864637
-        },
-        {
-          "name": "UltraTech Cement Ltd",
-          "pct": 3.60726
-        },
-        {
-          "name": "CG Power and Industrial Solutions Ltd",
-          "pct": 3.569561
-        },
-        {
-          "name": "Dixon Technologies India Ltd",
-          "pct": 3.189944
-        },
-        {
-          "name": "Apollo Hospitals Enterprise Ltd",
-          "pct": 2.771622
-        },
-        {
-          "name": "Jindal Steel Ltd",
-          "pct": 2.601823
-        },
-        {
-          "name": "TBO Tek Ltd",
-          "pct": 2.571643
-        },
-        {
-          "name": "GE Vernova T&D India Ltd",
-          "pct": 2.51336
-        }
-      ],
-      "sectors": [
-        {
-          "name": "Computer programming, consultancy and related activities",
-          "pct": 14.160606
-        },
-        {
-          "name": "Manufacture of Basic Metals",
-          "pct": 11.511385
-        },
-        {
-          "name": "Manufacture of computer, electronic and optical products",
-          "pct": 11.065683
-        },
-        {
-          "name": "Manufacture of electrical equipment",
-          "pct": 6.894567
-        },
-        {
-          "name": "Manufacture of motor vehicles, trailers and semi-trailers",
-          "pct": 6.600179
-        },
-        {
-          "name": "Human health activities",
-          "pct": 6.071436
-        },
-        {
-          "name": "Manufacture of pharmaceuticals,medicinal chemical and botanical products",
-          "pct": 5.929354
-        },
-        {
-          "name": "Manufacture of chemicals and chemical products",
-          "pct": 5.607969
-        },
-        {
-          "name": "Manufacture of other non-metallic mineral products",
-          "pct": 3.60726
-        },
-        {
-          "name": "Manufacture of rubber and plastics products",
-          "pct": 2.621569
-        },
-        {
-          "name": "Others",
-          "pct": 25.929993
-        }
-      ],
-      "returns": {
-        "1_month": {
-          "nav": 80.0174,
-          "change_pct": -2.693914
-        },
-        "3_months": {
-          "nav": 82.253,
-          "change_pct": -5.33865
-        },
-        "6_months": {
-          "nav": 77.2346,
-          "change_pct": 0.812071
-        },
-        "1_year": {
-          "nav": 80.6461,
-          "change_pct": -3.452492
-        },
-        "2_years": {
-          "nav": 81.2656,
-          "change_pct": -2.116645
-        },
-        "3_years": {
-          "nav": 60.8188,
-          "change_pct": 8.58309
-        },
-        "4_years": {
-          "nav": 53.8402,
-          "change_pct": 9.661566
-        },
-        "5_years": {
-          "nav": 52.7365,
-          "change_pct": 8.104215
-        },
-        "since_inception": {
-          "nav": 10.0,
-          "change_pct": 12.803151
-        }
-      },
-      "benchmark_returns": {
-        "1_month": {
-          "nav": 6594.4,
-          "change_pct": 0.138754
-        },
-        "3_months": {
-          "nav": 7031.8,
-          "change_pct": -6.09019
-        },
-        "6_months": {
-          "nav": 6819.5,
-          "change_pct": -3.166654
-        },
-        "1_year": {
-          "nav": 7119.2,
-          "change_pct": -7.243089
-        },
-        "2_years": {
-          "nav": 7592.28,
-          "change_pct": -6.73845
-        },
-        "3_years": {
-          "nav": 5554.37,
-          "change_pct": 5.936972
-        },
-        "4_years": {
-          "nav": 5204.25,
-          "change_pct": 6.134073
-        },
-        "5_years": {
-          "nav": 5201.15,
-          "change_pct": 4.89037
-        },
-        "since_inception": {
-          "nav": 1208.56,
-          "change_pct": 10.48217
-        }
-      }
-    },
-    "DAF": {
-      "month": "202610",
-      "sfin": "ULIF 066 12/09/22 DAF 110",
-      "official_name": "DYNAMIC ADVANTAGE FUND",
-      "manager": "Mr. Nimesh Mistry & Mr. Agraj Shah & Mr. Pankaj Agarwal",
-      "objective": "The primary investment objective of the Fund is to generate stable returns by investing in fixed income securities having shorter maturity periods. Under normal circumstances, the average maturity of the Fund may be in the range of 1-3 years.",
-      "type": "Hybrid",
-      "risk": "Medium",
-      "aum_cr": 358.417399,
-      "benchmark": "Nifty 50 - 50%, CRISIL Composite Bond Fund Index - 50%",
-      "asset_mix": {
-        "equity_pct": 63.6768,
-        "debt_pct": 32.843995,
-        "mmi_others_pct": 3.479205
-      },
-      "holdings": [
-        {
-          "name": "6.01% Gsec 21-07-2030",
-          "pct": 5.371849
-        },
-        {
-          "name": "Reliance Industries Ltd",
-          "pct": 4.429038
-        },
-        {
-          "name": "6.48% Gsec 06-10-2035",
-          "pct": 4.108321
-        },
-        {
-          "name": "7.18% Gsec 14-08-2033",
-          "pct": 3.524768
-        },
-        {
-          "name": "Bharti Airtel Ltd",
-          "pct": 3.17247
-        },
-        {
-          "name": "Infosys Ltd",
-          "pct": 3.012544
-        },
-        {
-          "name": "BSE Ltd",
-          "pct": 2.982716
-        },
-        {
-          "name": "7.06% Gsec 10-04-2028",
-          "pct": 2.890829
-        },
-        {
-          "name": "6.90% Gsec 15-04-2065",
-          "pct": 2.829301
-        },
-        {
-          "name": "ETERNAL LIMITED",
-          "pct": 2.219503
-        }
-      ],
-      "sectors": [
-        {
-          "name": "Central Government Securities",
-          "pct": 31.859886
-        },
-        {
-          "name": "Financial service activities, except insurance and pension funding",
-          "pct": 12.347448
-        },
-        {
-          "name": "Manufacture of pharmaceuticals,medicinal chemical and botanical products",
-          "pct": 6.179794
-        },
-        {
-          "name": "Telecommunications",
-          "pct": 5.144893
-        },
-        {
-          "name": "Manufacture of coke and refined petroleum products",
-          "pct": 4.429038
-        },
-        {
-          "name": "Computer programming, consultancy and related activities",
-          "pct": 4.03874
-        },
-        {
-          "name": "Manufacture of machinery and equipment n.e.c.",
-          "pct": 3.814522
-        },
-        {
-          "name": "Information service activities",
-          "pct": 3.456978
-        },
-        {
-          "name": "Other financial activities",
-          "pct": 2.982716
-        },
-        {
-          "name": "Manufacture of motor vehicles, trailers and semi-trailers",
-          "pct": 2.743057
-        },
-        {
-          "name": "Others",
-          "pct": 23.002929
-        }
-      ],
-      "returns": {
-        "1_month": {
-          "nav": 16.0659,
-          "change_pct": -1.346952
-        },
-        "3_months": {
-          "nav": 16.4291,
-          "change_pct": -3.527886
-        },
-        "6_months": {
-          "nav": 15.862,
-          "change_pct": -0.078805
-        },
-        "1_year": {
-          "nav": 16.2619,
-          "change_pct": -2.535989
-        },
-        "2_years": {
-          "nav": 15.211,
-          "change_pct": 2.077236
-        },
-        "3_years": {
-          "nav": 11.3461,
-          "change_pct": 11.786576
-        },
-        "4_years": {
-          "nav": 0.0,
-          "change_pct": null
-        },
-        "5_years": {
-          "nav": 0.0,
-          "change_pct": null
-        },
-        "since_inception": {
-          "nav": 10.0,
-          "change_pct": 13.703047
-        }
-      },
-      "benchmark_returns": {
-        "1_month": {
-          "nav": null,
-          "change_pct": 0.599844
-        },
-        "3_months": {
-          "nav": null,
-          "change_pct": -3.317926
-        },
-        "6_months": {
-          "nav": null,
-          "change_pct": -1.224463
-        },
-        "1_year": {
-          "nav": null,
-          "change_pct": -4.001835
-        },
-        "2_years": {
-          "nav": null,
-          "change_pct": 1.198682
-        },
-        "3_years": {
-          "nav": null,
-          "change_pct": 6.457176
-        },
-        "4_years": {
-          "nav": null,
-          "change_pct": null
-        },
-        "5_years": {
-          "nav": NaN,
-          "change_pct": NaN
-        },
-        "since_inception": {
-          "nav": NaN,
-          "change_pct": 7.310338
-        }
-      }
-    },
     "EOF": {
       "month": "202610",
       "sfin": "ULIF 064 12/09/22 EOF 110",
@@ -2701,543 +3061,183 @@
         }
       }
     },
-    "WLF": {
+    "TSS": {
       "month": "202610",
-      "sfin": "ULIF 013 04/01/07 WLF 110",
-      "official_name": "WHOLE LIFE SHORT TERM FIXED INCOME FUND",
-      "manager": "Mr. Pankaj Agarwal",
-      "objective": "The primary investment objective of the Fund is to generate stable returns by investing in fixed income securities having shorter maturity periods. Under normal circumstances, the average maturity of the Fund may be in the range of 1-3 years.",
-      "type": "Debt",
-      "risk": "Medium",
-      "aum_cr": 316.134006,
-      "benchmark": "CRISIL Short Term Bond Fund Index - 100%",
+      "sfin": "ULIF 035 16/10/09 TSS 110",
+      "official_name": "SUPER SELECT EQUITY FUND",
+      "manager": "Mr. Nimesh Mistry & Mr. Agraj Shah",
+      "objective": "The primary investment objective of the fund is to provide income distribution over a period of medium to long term while at all times emphasizing the importance of capital appreciation. The fund will invest significant amount in equity and equity linked instruments specifically excluding companies predominantly dealing in Gambling, Lotteries/Contests, Animal Produce, Liquor, Tobacco, Entertainment (Films, TV etc) Hotels, Banks and Financial Institutions",
+      "type": "Equity",
+      "risk": "High",
+      "aum_cr": 1145.847677,
+      "benchmark": "Nifty 500 Shariah - 100%",
       "asset_mix": {
-        "equity_pct": 0.0,
-        "debt_pct": 81.24458,
-        "mmi_others_pct": 18.75542
+        "equity_pct": 93.91927,
+        "debt_pct": 0.0,
+        "mmi_others_pct": 6.08073
       },
       "holdings": [
         {
-          "name": "7.06% Gsec 10-04-2028",
-          "pct": 8.19072
+          "name": "Syrma SGS Technology Ltd",
+          "pct": 7.875739
         },
         {
-          "name": "0.00% Gsec 31-Dec-2027",
-          "pct": 7.07412
+          "name": "Shyam Metalics and Energy Ltd",
+          "pct": 4.942799
         },
         {
-          "name": "8.10% Bajaj Finance Ltd. 08-01-2027",
-          "pct": 6.111141
+          "name": "Infosys Ltd",
+          "pct": 4.864637
         },
         {
-          "name": "7.02% Bajaj Housing Finance Ltd. 26-05-2028",
-          "pct": 6.096065
+          "name": "UltraTech Cement Ltd",
+          "pct": 3.60726
         },
         {
-          "name": "7.18% Sundaram Finance Ltd 16-05-2028",
-          "pct": 5.993473
+          "name": "CG Power and Industrial Solutions Ltd",
+          "pct": 3.569561
         },
         {
-          "name": "8.75% Bharti Telecom Ltd 05-11-2028",
-          "pct": 5.51316
+          "name": "Dixon Technologies India Ltd",
+          "pct": 3.189944
         },
         {
-          "name": "7.59% PFC Ltd. 17-01-2028",
-          "pct": 4.705094
+          "name": "Apollo Hospitals Enterprise Ltd",
+          "pct": 2.771622
         },
         {
-          "name": "7.44% REC Ltd. 29-02-2028",
-          "pct": 4.543418
+          "name": "Jindal Steel Ltd",
+          "pct": 2.601823
         },
         {
-          "name": "7.77% HDFC Bank Ltd 28-06-2027",
-          "pct": 4.502612
+          "name": "TBO Tek Ltd",
+          "pct": 2.571643
         },
         {
-          "name": "7.48% NABARD 15-09-2028",
-          "pct": 4.501234
+          "name": "GE Vernova T&D India Ltd",
+          "pct": 2.51336
         }
       ],
       "sectors": [
         {
-          "name": "Financial service activities, except insurance and pension funding",
-          "pct": 58.432047
+          "name": "Computer programming, consultancy and related activities",
+          "pct": 14.160606
         },
         {
-          "name": "Central Government Securities",
-          "pct": 24.147754
+          "name": "Manufacture of Basic Metals",
+          "pct": 11.511385
         },
         {
-          "name": "Telecommunications",
-          "pct": 5.51316
+          "name": "Manufacture of computer, electronic and optical products",
+          "pct": 11.065683
         },
         {
-          "name": "Electricity, gas, steam and air conditioning supply",
-          "pct": 0.941663
+          "name": "Manufacture of electrical equipment",
+          "pct": 6.894567
         },
         {
-          "name": "0",
-          "pct": 0.0
+          "name": "Manufacture of motor vehicles, trailers and semi-trailers",
+          "pct": 6.600179
         },
         {
-          "name": "0",
-          "pct": 0.0
-        },
-        {
-          "name": "0",
-          "pct": 0.0
-        },
-        {
-          "name": "0",
-          "pct": 0.0
-        },
-        {
-          "name": "0",
-          "pct": 0.0
-        },
-        {
-          "name": "0",
-          "pct": 0.0
-        },
-        {
-          "name": "Others",
-          "pct": 10.965376
-        }
-      ],
-      "returns": {
-        "1_month": {
-          "nav": 37.5835,
-          "change_pct": 0.073703
-        },
-        "3_months": {
-          "nav": 37.3427,
-          "change_pct": 0.719016
-        },
-        "6_months": {
-          "nav": 36.6804,
-          "change_pct": 2.537595
-        },
-        "1_year": {
-          "nav": 35.9406,
-          "change_pct": 4.648225
-        },
-        "2_years": {
-          "nav": 33.3716,
-          "change_pct": 6.162242
-        },
-        "3_years": {
-          "nav": 31.0415,
-          "change_pct": 6.608418
-        },
-        "4_years": {
-          "nav": 29.1607,
-          "change_pct": 6.568735
-        },
-        "5_years": {
-          "nav": 28.4321,
-          "change_pct": 5.75518
-        },
-        "since_inception": {
-          "nav": 10.0,
-          "change_pct": 6.946207
-        }
-      },
-      "benchmark_returns": {
-        "1_month": {
-          "nav": 5423.2927,
-          "change_pct": -0.168838
-        },
-        "3_months": {
-          "nav": 5400.3772,
-          "change_pct": 0.254777
-        },
-        "6_months": {
-          "nav": 5298.5132,
-          "change_pct": 2.182176
-        },
-        "1_year": {
-          "nav": 5192.2532,
-          "change_pct": 4.273345
-        },
-        "2_years": {
-          "nav": 4805.8841,
-          "change_pct": 6.13972
-        },
-        "3_years": {
-          "nav": 4443.9549,
-          "change_pct": 6.803752
-        },
-        "4_years": {
-          "nav": 4138.1724,
-          "change_pct": 6.949842
-        },
-        "5_years": {
-          "nav": 4021.3024,
-          "change_pct": 6.128613
-        },
-        "since_inception": {
-          "nav": 1286.08,
-          "change_pct": 7.558955
-        }
-      }
-    },
-    "WLI": {
-      "month": "202610",
-      "sfin": "ULIF 012 04/01/07 WLI 110",
-      "official_name": "WHOLE LIFE INCOME FUND",
-      "manager": "Mr. Pankaj Agarwal",
-      "objective": "The primary investment objective of the Fund is to generate income through investing in a range of debt and money market instruments of various maturities with a view to maximizing the optimal balance between yield, safety and liquidity. The Fund will have no investments in equity or equity linked instruments at any point in time",
-      "type": "Debt",
-      "risk": "Medium",
-      "aum_cr": 809.774519,
-      "benchmark": "CRISIL Composite Bond Fund Index - 100%",
-      "asset_mix": {
-        "equity_pct": 0.0,
-        "debt_pct": 77.328871,
-        "mmi_others_pct": 22.671129
-      },
-      "holdings": [
-        {
-          "name": "7.06% Gsec 10-04-2028",
-          "pct": 5.510816
-        },
-        {
-          "name": "7.48% NABARD 15-09-2028",
-          "pct": 4.176561
-        },
-        {
-          "name": "8.00% HDFC Bank Ltd 27-07-2032",
-          "pct": 4.093519
-        },
-        {
-          "name": "7.51% State Bank of India 06-12-2032",
-          "pct": 4.057397
-        },
-        {
-          "name": "7.24% Gsec 18-08-2055",
-          "pct": 4.015377
-        },
-        {
-          "name": "6.90% Gsec 15-04-2065",
-          "pct": 3.665612
-        },
-        {
-          "name": "7.80% HDFC Bank Ltd 06-09-2032",
-          "pct": 2.668001
-        },
-        {
-          "name": "0.00% Gsec 25-May-2030",
-          "pct": 2.4301
-        },
-        {
-          "name": "7.71% LIC Housing Finance Ltd 09-05-2033",
-          "pct": 1.834405
-        },
-        {
-          "name": "7.63% Kotak Bank Ltd 01-12-2029",
-          "pct": 1.816874
-        }
-      ],
-      "sectors": [
-        {
-          "name": "Financial service activities, except insurance and pension funding",
-          "pct": 40.711357
-        },
-        {
-          "name": "Central Government Securities",
-          "pct": 38.159752
-        },
-        {
-          "name": "State Government Securities",
-          "pct": 2.472416
-        },
-        {
-          "name": "Telecommunications",
-          "pct": 2.058161
-        },
-        {
-          "name": "0",
-          "pct": 0.0
-        },
-        {
-          "name": "0",
-          "pct": 0.0
-        },
-        {
-          "name": "0",
-          "pct": 0.0
-        },
-        {
-          "name": "0",
-          "pct": 0.0
-        },
-        {
-          "name": "0",
-          "pct": 0.0
-        },
-        {
-          "name": "0",
-          "pct": 0.0
-        },
-        {
-          "name": "Others",
-          "pct": 16.598314
-        }
-      ],
-      "returns": {
-        "1_month": {
-          "nav": 42.1786,
-          "change_pct": -0.619508
-        },
-        "3_months": {
-          "nav": 42.3672,
-          "change_pct": -1.061906
-        },
-        "6_months": {
-          "nav": 41.225,
-          "change_pct": 1.679321
-        },
-        "1_year": {
-          "nav": 40.9827,
-          "change_pct": 2.280474
-        },
-        "2_years": {
-          "nav": 38.2681,
-          "change_pct": 4.65939
-        },
-        "3_years": {
-          "nav": 34.6182,
-          "change_pct": 6.585045
-        },
-        "4_years": {
-          "nav": 32.6171,
-          "change_pct": 6.472387
-        },
-        "5_years": {
-          "nav": 32.0136,
-          "change_pct": 5.538704
-        },
-        "since_inception": {
-          "nav": 10.0,
-          "change_pct": 7.529001
-        }
-      },
-      "benchmark_returns": {
-        "1_month": {
-          "nav": 5235.2364,
-          "change_pct": -0.712961
-        },
-        "3_months": {
-          "nav": 5259.9425,
-          "change_pct": -1.179315
-        },
-        "6_months": {
-          "nav": 5121.7667,
-          "change_pct": 1.486684
-        },
-        "1_year": {
-          "nav": 5077.4427,
-          "change_pct": 2.372622
-        },
-        "2_years": {
-          "nav": 4732.08,
-          "change_pct": 4.806541
-        },
-        "3_years": {
-          "nav": 4314.5906,
-          "change_pct": 6.405258
-        },
-        "4_years": {
-          "nav": 4019.0171,
-          "change_pct": 6.641747
-        },
-        "5_years": {
-          "nav": 3962.3492,
-          "change_pct": 5.578435
-        },
-        "since_inception": {
-          "nav": 1301.73,
-          "change_pct": 7.26489
-        }
-      }
-    },
-    "WLS": {
-      "month": "202610",
-      "sfin": "ULIF 011 04/01/07 WLS 110",
-      "official_name": "WHOLE LIFE STABLE GROWTH FUND",
-      "manager": "Mr. Nimesh Mistry & Mr. Agraj Shah & Mr. Pankaj Agarwal",
-      "objective": "The primary investment objective of the fund is to provide reasonable returns with low to medium risk",
-      "type": "Hybrid",
-      "risk": "Medium",
-      "aum_cr": 285.095822,
-      "benchmark": "Nifty 50 - 40%, CRISIL Composite Bond Fund Index - 60%",
-      "asset_mix": {
-        "equity_pct": 41.602543,
-        "debt_pct": 53.247509,
-        "mmi_others_pct": 5.149948
-      },
-      "holdings": [
-        {
-          "name": "7.32% Gsec 13-11-2030",
-          "pct": 6.803811
-        },
-        {
-          "name": "6.48% Gsec 06-10-2035",
-          "pct": 5.904707
-        },
-        {
-          "name": "6.68% Gsec 07-07-2040",
-          "pct": 5.808482
-        },
-        {
-          "name": "6.01% Gsec 21-07-2030",
-          "pct": 5.065044
-        },
-        {
-          "name": "7.06% Gsec 10-04-2028",
-          "pct": 5.029143
-        },
-        {
-          "name": "Reliance Industries Ltd",
-          "pct": 3.178005
-        },
-        {
-          "name": "7.10% Gsec 08-04-2034",
-          "pct": 2.989642
-        },
-        {
-          "name": "BSE Ltd",
-          "pct": 2.982468
-        },
-        {
-          "name": "7.18% Gsec 14-08-2033",
-          "pct": 2.203055
-        },
-        {
-          "name": "Bharti Airtel Ltd",
-          "pct": 2.129564
-        }
-      ],
-      "sectors": [
-        {
-          "name": "Central Government Securities",
-          "pct": 46.094747
-        },
-        {
-          "name": "Financial service activities, except insurance and pension funding",
-          "pct": 9.511062
+          "name": "Human health activities",
+          "pct": 6.071436
         },
         {
           "name": "Manufacture of pharmaceuticals,medicinal chemical and botanical products",
-          "pct": 3.9699
+          "pct": 5.929354
         },
         {
-          "name": "State Government Securities",
-          "pct": 3.899297
+          "name": "Manufacture of chemicals and chemical products",
+          "pct": 5.607969
         },
         {
-          "name": "Manufacture of coke and refined petroleum products",
-          "pct": 3.178005
+          "name": "Manufacture of other non-metallic mineral products",
+          "pct": 3.60726
         },
         {
-          "name": "Other financial activities",
-          "pct": 2.982468
-        },
-        {
-          "name": "Telecommunications",
-          "pct": 2.618537
-        },
-        {
-          "name": "Computer programming, consultancy and related activities",
-          "pct": 2.430017
-        },
-        {
-          "name": "Manufacture of machinery and equipment n.e.c.",
-          "pct": 2.364207
-        },
-        {
-          "name": "Information service activities",
-          "pct": 1.941842
+          "name": "Manufacture of rubber and plastics products",
+          "pct": 2.621569
         },
         {
           "name": "Others",
-          "pct": 21.009918
+          "pct": 25.929993
         }
       ],
       "returns": {
         "1_month": {
-          "nav": 66.4189,
-          "change_pct": -1.485722
+          "nav": 80.0174,
+          "change_pct": -2.693914
         },
         "3_months": {
-          "nav": 67.8521,
-          "change_pct": -3.566581
+          "nav": 82.253,
+          "change_pct": -5.33865
         },
         "6_months": {
-          "nav": 65.6281,
-          "change_pct": -0.298653
+          "nav": 77.2346,
+          "change_pct": 0.812071
         },
         "1_year": {
-          "nav": 65.9633,
-          "change_pct": -0.805296
+          "nav": 80.6461,
+          "change_pct": -3.452492
         },
         "2_years": {
-          "nav": 61.156,
-          "change_pct": 3.436995
+          "nav": 81.2656,
+          "change_pct": -2.116645
         },
         "3_years": {
-          "nav": 48.3164,
-          "change_pct": 10.636585
+          "nav": 60.8188,
+          "change_pct": 8.58309
         },
         "4_years": {
-          "nav": 43.2707,
-          "change_pct": 10.891749
+          "nav": 53.8402,
+          "change_pct": 9.661566
         },
         "5_years": {
-          "nav": 42.5966,
-          "change_pct": 8.964037
+          "nav": 52.7365,
+          "change_pct": 8.104215
         },
         "since_inception": {
           "nav": 10.0,
-          "change_pct": 9.954489
+          "change_pct": 12.803151
         }
       },
       "benchmark_returns": {
         "1_month": {
-          "nav": null,
-          "change_pct": 0.337283
+          "nav": 6594.4,
+          "change_pct": 0.138754
         },
         "3_months": {
-          "nav": null,
-          "change_pct": -2.890204
+          "nav": 7031.8,
+          "change_pct": -6.09019
         },
         "6_months": {
-          "nav": null,
-          "change_pct": -0.682233
+          "nav": 6819.5,
+          "change_pct": -3.166654
         },
         "1_year": {
-          "nav": null,
-          "change_pct": -2.726944
+          "nav": 7119.2,
+          "change_pct": -7.243089
         },
         "2_years": {
-          "nav": null,
-          "change_pct": 1.920254
+          "nav": 7592.28,
+          "change_pct": -6.73845
         },
         "3_years": {
-          "nav": null,
-          "change_pct": 6.446792
+          "nav": 5554.37,
+          "change_pct": 5.936972
         },
         "4_years": {
-          "nav": null,
-          "change_pct": 6.530254
+          "nav": 5204.25,
+          "change_pct": 6.134073
         },
         "5_years": {
-          "nav": null,
-          "change_pct": 5.531322
+          "nav": 5201.15,
+          "change_pct": 4.89037
         },
         "since_inception": {
-          "nav": null,
-          "change_pct": 7.996137
+          "nav": 1208.56,
+          "change_pct": 10.48217
         }
       }
     }
