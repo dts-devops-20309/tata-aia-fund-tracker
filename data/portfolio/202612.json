@@ -1,6 +1,186 @@
 {
   "month": "202612",
   "funds": {
+    "TLC": {
+      "month": "202610",
+      "sfin": "ULIF 017 07/01/08 TLC 110",
+      "official_name": "LARGE CAP EQUITY FUND",
+      "manager": "Mr. Nimesh Mistry & Mr. Agraj Shah",
+      "objective": "The primary investment objective of the Fund is to generate long term capital appreciation from a portfolio that is invested predominantly in equity and equity linked securities.",
+      "type": "Equity",
+      "risk": "High",
+      "aum_cr": 2456.407126,
+      "benchmark": "Nifty 50 - 100%",
+      "asset_mix": {
+        "equity_pct": 97.91214,
+        "debt_pct": 0.0,
+        "mmi_others_pct": 2.08786
+      },
+      "holdings": [
+        {
+          "name": "Reliance Industries Ltd",
+          "pct": 6.470459
+        },
+        {
+          "name": "Bharti Airtel Ltd",
+          "pct": 6.140942
+        },
+        {
+          "name": "Larsen & Toubro Ltd",
+          "pct": 4.978802
+        },
+        {
+          "name": "HDFC Bank Ltd",
+          "pct": 4.799425
+        },
+        {
+          "name": "ICICI Bank Ltd",
+          "pct": 4.749271
+        },
+        {
+          "name": "Divis Laboratories Ltd",
+          "pct": 3.405671
+        },
+        {
+          "name": "Infosys Ltd",
+          "pct": 3.376883
+        },
+        {
+          "name": "BSE Ltd",
+          "pct": 3.239837
+        },
+        {
+          "name": "One97 Communications Ltd",
+          "pct": 3.002542
+        },
+        {
+          "name": "ETERNAL LIMITED",
+          "pct": 2.857702
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Financial service activities, except insurance and pension funding",
+          "pct": 29.706895
+        },
+        {
+          "name": "Manufacture of coke and refined petroleum products",
+          "pct": 7.630283
+        },
+        {
+          "name": "Computer programming, consultancy and related activities",
+          "pct": 6.311939
+        },
+        {
+          "name": "Telecommunications",
+          "pct": 6.140942
+        },
+        {
+          "name": "Information service activities",
+          "pct": 5.860244
+        },
+        {
+          "name": "Civil engineering",
+          "pct": 4.978802
+        },
+        {
+          "name": "Other financial activities",
+          "pct": 4.644238
+        },
+        {
+          "name": "Manufacture of pharmaceuticals,medicinal chemical and botanical products",
+          "pct": 4.28929
+        },
+        {
+          "name": "Manufacture of machinery and equipment n.e.c.",
+          "pct": 3.597288
+        },
+        {
+          "name": "Scientific research and development",
+          "pct": 3.405671
+        },
+        {
+          "name": "Others",
+          "pct": 23.434409
+        }
+      ],
+      "returns": {
+        "1_month": {
+          "nav": 70.9347,
+          "change_pct": 0.028054
+        },
+        "3_months": {
+          "nav": 74.8257,
+          "change_pct": -5.17349
+        },
+        "6_months": {
+          "nav": 71.8579,
+          "change_pct": -1.257064
+        },
+        "1_year": {
+          "nav": 74.3337,
+          "change_pct": -4.545852
+        },
+        "2_years": {
+          "nav": 71.3913,
+          "change_pct": -0.306319
+        },
+        "3_years": {
+          "nav": 53.1826,
+          "change_pct": 10.087243
+        },
+        "4_years": {
+          "nav": 46.927,
+          "change_pct": 10.889249
+        },
+        "5_years": {
+          "nav": 45.8167,
+          "change_pct": 9.14186
+        },
+        "since_inception": {
+          "nav": 10.0,
+          "change_pct": 10.97674
+        }
+      },
+      "benchmark_returns": {
+        "1_month": {
+          "nav": 22620.45,
+          "change_pct": 1.91265
+        },
+        "3_months": {
+          "nav": 24383.6,
+          "change_pct": -5.456536
+        },
+        "6_months": {
+          "nav": 23997.55,
+          "change_pct": -3.93561
+        },
+        "1_year": {
+          "nav": 25722.1,
+          "change_pct": -10.376291
+        },
+        "2_years": {
+          "nav": 24205.35,
+          "change_pct": -2.409176
+        },
+        "3_years": {
+          "nav": 19079.6,
+          "change_pct": 6.509094
+        },
+        "4_years": {
+          "nav": 18012.2,
+          "change_pct": 6.363016
+        },
+        "5_years": {
+          "nav": 17671.65,
+          "change_pct": 5.460651
+        },
+        "since_inception": {
+          "nav": 6200.1,
+          "change_pct": 7.22959
+        }
+      }
+    },
     "WLS": {
       "month": "202610",
       "sfin": "ULIF 011 04/01/07 WLS 110",
@@ -2518,186 +2698,6 @@
         "since_inception": {
           "nav": 19429.15,
           "change_pct": 4.309479
-        }
-      }
-    },
-    "TLC": {
-      "month": "202610",
-      "sfin": "ULIF 017 07/01/08 TLC 110",
-      "official_name": "LARGE CAP EQUITY FUND",
-      "manager": "Mr. Nimesh Mistry & Mr. Agraj Shah",
-      "objective": "The primary investment objective of the Fund is to generate long term capital appreciation from a portfolio that is invested predominantly in equity and equity linked securities.",
-      "type": "Equity",
-      "risk": "High",
-      "aum_cr": 2456.407126,
-      "benchmark": "Nifty 50 - 100%",
-      "asset_mix": {
-        "equity_pct": 97.91214,
-        "debt_pct": 0.0,
-        "mmi_others_pct": 2.08786
-      },
-      "holdings": [
-        {
-          "name": "Reliance Industries Ltd",
-          "pct": 6.470459
-        },
-        {
-          "name": "Bharti Airtel Ltd",
-          "pct": 6.140942
-        },
-        {
-          "name": "Larsen & Toubro Ltd",
-          "pct": 4.978802
-        },
-        {
-          "name": "HDFC Bank Ltd",
-          "pct": 4.799425
-        },
-        {
-          "name": "ICICI Bank Ltd",
-          "pct": 4.749271
-        },
-        {
-          "name": "Divis Laboratories Ltd",
-          "pct": 3.405671
-        },
-        {
-          "name": "Infosys Ltd",
-          "pct": 3.376883
-        },
-        {
-          "name": "BSE Ltd",
-          "pct": 3.239837
-        },
-        {
-          "name": "One97 Communications Ltd",
-          "pct": 3.002542
-        },
-        {
-          "name": "ETERNAL LIMITED",
-          "pct": 2.857702
-        }
-      ],
-      "sectors": [
-        {
-          "name": "Financial service activities, except insurance and pension funding",
-          "pct": 29.706895
-        },
-        {
-          "name": "Manufacture of coke and refined petroleum products",
-          "pct": 7.630283
-        },
-        {
-          "name": "Computer programming, consultancy and related activities",
-          "pct": 6.311939
-        },
-        {
-          "name": "Telecommunications",
-          "pct": 6.140942
-        },
-        {
-          "name": "Information service activities",
-          "pct": 5.860244
-        },
-        {
-          "name": "Civil engineering",
-          "pct": 4.978802
-        },
-        {
-          "name": "Other financial activities",
-          "pct": 4.644238
-        },
-        {
-          "name": "Manufacture of pharmaceuticals,medicinal chemical and botanical products",
-          "pct": 4.28929
-        },
-        {
-          "name": "Manufacture of machinery and equipment n.e.c.",
-          "pct": 3.597288
-        },
-        {
-          "name": "Scientific research and development",
-          "pct": 3.405671
-        },
-        {
-          "name": "Others",
-          "pct": 23.434409
-        }
-      ],
-      "returns": {
-        "1_month": {
-          "nav": 70.9347,
-          "change_pct": 0.028054
-        },
-        "3_months": {
-          "nav": 74.8257,
-          "change_pct": -5.17349
-        },
-        "6_months": {
-          "nav": 71.8579,
-          "change_pct": -1.257064
-        },
-        "1_year": {
-          "nav": 74.3337,
-          "change_pct": -4.545852
-        },
-        "2_years": {
-          "nav": 71.3913,
-          "change_pct": -0.306319
-        },
-        "3_years": {
-          "nav": 53.1826,
-          "change_pct": 10.087243
-        },
-        "4_years": {
-          "nav": 46.927,
-          "change_pct": 10.889249
-        },
-        "5_years": {
-          "nav": 45.8167,
-          "change_pct": 9.14186
-        },
-        "since_inception": {
-          "nav": 10.0,
-          "change_pct": 10.97674
-        }
-      },
-      "benchmark_returns": {
-        "1_month": {
-          "nav": 22620.45,
-          "change_pct": 1.91265
-        },
-        "3_months": {
-          "nav": 24383.6,
-          "change_pct": -5.456536
-        },
-        "6_months": {
-          "nav": 23997.55,
-          "change_pct": -3.93561
-        },
-        "1_year": {
-          "nav": 25722.1,
-          "change_pct": -10.376291
-        },
-        "2_years": {
-          "nav": 24205.35,
-          "change_pct": -2.409176
-        },
-        "3_years": {
-          "nav": 19079.6,
-          "change_pct": 6.509094
-        },
-        "4_years": {
-          "nav": 18012.2,
-          "change_pct": 6.363016
-        },
-        "5_years": {
-          "nav": 17671.65,
-          "change_pct": 5.460651
-        },
-        "since_inception": {
-          "nav": 6200.1,
-          "change_pct": 7.22959
         }
       }
     },
