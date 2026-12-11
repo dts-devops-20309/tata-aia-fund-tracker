@@ -1,6 +1,186 @@
 {
   "month": "202612",
   "funds": {
+    "ITT": {
+      "month": "202610",
+      "sfin": "ULIF 027 12/01/09 ITT 110",
+      "official_name": "TOP 200 FUND",
+      "manager": "Mr. Nimesh Mistry & Mr. Agraj Shah",
+      "objective": "The Top 200 fund will invest primarily in select stocks and equity linked instruments which are a part of BSE 200 Index with a focus on generating long term capital appreciation. The fund will not replicate the index but aim to attain performance better than the performance of the Index. As a defensive strategy arising out of market conditions, the scheme may also invest in debt and money market instruments.",
+      "type": "Equity",
+      "risk": "High",
+      "aum_cr": 3439.589665,
+      "benchmark": "S&P BSE 200 - 100%",
+      "asset_mix": {
+        "equity_pct": 92.176943,
+        "debt_pct": 0.0,
+        "mmi_others_pct": 7.823057
+      },
+      "holdings": [
+        {
+          "name": "ICICI Bank Ltd",
+          "pct": 4.470882
+        },
+        {
+          "name": "Reliance Industries Ltd",
+          "pct": 4.132424
+        },
+        {
+          "name": "BSE Ltd",
+          "pct": 3.268715
+        },
+        {
+          "name": "Ather Energy Ltd",
+          "pct": 2.939032
+        },
+        {
+          "name": "ETERNAL LIMITED",
+          "pct": 2.924491
+        },
+        {
+          "name": "Divis Laboratories Ltd",
+          "pct": 2.767644
+        },
+        {
+          "name": "One97 Communications Ltd",
+          "pct": 2.632387
+        },
+        {
+          "name": "HDFC Bank Ltd",
+          "pct": 2.582126
+        },
+        {
+          "name": "Larsen & Toubro Ltd",
+          "pct": 2.476383
+        },
+        {
+          "name": "Bharti Airtel Ltd",
+          "pct": 2.400283
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Financial service activities, except insurance and pension funding",
+          "pct": 14.971032
+        },
+        {
+          "name": "Information service activities",
+          "pct": 6.075661
+        },
+        {
+          "name": "Manufacture of computer, electronic and optical products",
+          "pct": 5.449357
+        },
+        {
+          "name": "Computer programming, consultancy and related activities",
+          "pct": 5.361815
+        },
+        {
+          "name": "Manufacture of coke and refined petroleum products",
+          "pct": 5.122513
+        },
+        {
+          "name": "Manufacture of electrical equipment",
+          "pct": 5.114153
+        },
+        {
+          "name": "Manufacture of Basic Metals",
+          "pct": 5.098515
+        },
+        {
+          "name": "Other financial activities",
+          "pct": 4.707773
+        },
+        {
+          "name": "Manufacture of pharmaceuticals,medicinal chemical and botanical products",
+          "pct": 4.547448
+        },
+        {
+          "name": "Warehousing and support activities for transportation",
+          "pct": 4.046025
+        },
+        {
+          "name": "Others",
+          "pct": 39.505708
+        }
+      ],
+      "returns": {
+        "1_month": {
+          "nav": 185.8076,
+          "change_pct": -1.931729
+        },
+        "3_months": {
+          "nav": 190.4838,
+          "change_pct": -4.339214
+        },
+        "6_months": {
+          "nav": 177.8179,
+          "change_pct": 2.474666
+        },
+        "1_year": {
+          "nav": 184.0942,
+          "change_pct": -1.018989
+        },
+        "2_years": {
+          "nav": 173.6653,
+          "change_pct": 2.4329
+        },
+        "3_years": {
+          "nav": 121.6247,
+          "change_pct": 14.425654
+        },
+        "4_years": {
+          "nav": 101.7543,
+          "change_pct": 15.680406
+        },
+        "5_years": {
+          "nav": 93.6146,
+          "change_pct": 14.248283
+        },
+        "since_inception": {
+          "nav": 10.0,
+          "change_pct": 17.70288
+        }
+      },
+      "benchmark_returns": {
+        "1_month": {
+          "nav": 10661.33,
+          "change_pct": -0.004221
+        },
+        "3_months": {
+          "nav": 11419.78,
+          "change_pct": -6.645487
+        },
+        "6_months": {
+          "nav": 11105.94,
+          "change_pct": -4.007405
+        },
+        "1_year": {
+          "nav": 11671.26,
+          "change_pct": -8.656992
+        },
+        "2_years": {
+          "nav": 11120.83,
+          "change_pct": -2.089803
+        },
+        "3_years": {
+          "nav": 8355.24,
+          "change_pct": 8.462108
+        },
+        "4_years": {
+          "nav": 7851.2,
+          "change_pct": 7.947914
+        },
+        "5_years": {
+          "nav": 7638.9,
+          "change_pct": 6.893783
+        },
+        "since_inception": {
+          "nav": 1091.37,
+          "change_pct": 13.653355
+        }
+      }
+    },
     "TLC": {
       "month": "202610",
       "sfin": "ULIF 017 07/01/08 TLC 110",
@@ -358,186 +538,6 @@
         "since_inception": {
           "nav": null,
           "change_pct": 7.996137
-        }
-      }
-    },
-    "ITT": {
-      "month": "202610",
-      "sfin": "ULIF 027 12/01/09 ITT 110",
-      "official_name": "TOP 200 FUND",
-      "manager": "Mr. Nimesh Mistry & Mr. Agraj Shah",
-      "objective": "The Top 200 fund will invest primarily in select stocks and equity linked instruments which are a part of BSE 200 Index with a focus on generating long term capital appreciation. The fund will not replicate the index but aim to attain performance better than the performance of the Index. As a defensive strategy arising out of market conditions, the scheme may also invest in debt and money market instruments.",
-      "type": "Equity",
-      "risk": "High",
-      "aum_cr": 3439.589665,
-      "benchmark": "S&P BSE 200 - 100%",
-      "asset_mix": {
-        "equity_pct": 92.176943,
-        "debt_pct": 0.0,
-        "mmi_others_pct": 7.823057
-      },
-      "holdings": [
-        {
-          "name": "ICICI Bank Ltd",
-          "pct": 4.470882
-        },
-        {
-          "name": "Reliance Industries Ltd",
-          "pct": 4.132424
-        },
-        {
-          "name": "BSE Ltd",
-          "pct": 3.268715
-        },
-        {
-          "name": "Ather Energy Ltd",
-          "pct": 2.939032
-        },
-        {
-          "name": "ETERNAL LIMITED",
-          "pct": 2.924491
-        },
-        {
-          "name": "Divis Laboratories Ltd",
-          "pct": 2.767644
-        },
-        {
-          "name": "One97 Communications Ltd",
-          "pct": 2.632387
-        },
-        {
-          "name": "HDFC Bank Ltd",
-          "pct": 2.582126
-        },
-        {
-          "name": "Larsen & Toubro Ltd",
-          "pct": 2.476383
-        },
-        {
-          "name": "Bharti Airtel Ltd",
-          "pct": 2.400283
-        }
-      ],
-      "sectors": [
-        {
-          "name": "Financial service activities, except insurance and pension funding",
-          "pct": 14.971032
-        },
-        {
-          "name": "Information service activities",
-          "pct": 6.075661
-        },
-        {
-          "name": "Manufacture of computer, electronic and optical products",
-          "pct": 5.449357
-        },
-        {
-          "name": "Computer programming, consultancy and related activities",
-          "pct": 5.361815
-        },
-        {
-          "name": "Manufacture of coke and refined petroleum products",
-          "pct": 5.122513
-        },
-        {
-          "name": "Manufacture of electrical equipment",
-          "pct": 5.114153
-        },
-        {
-          "name": "Manufacture of Basic Metals",
-          "pct": 5.098515
-        },
-        {
-          "name": "Other financial activities",
-          "pct": 4.707773
-        },
-        {
-          "name": "Manufacture of pharmaceuticals,medicinal chemical and botanical products",
-          "pct": 4.547448
-        },
-        {
-          "name": "Warehousing and support activities for transportation",
-          "pct": 4.046025
-        },
-        {
-          "name": "Others",
-          "pct": 39.505708
-        }
-      ],
-      "returns": {
-        "1_month": {
-          "nav": 185.8076,
-          "change_pct": -1.931729
-        },
-        "3_months": {
-          "nav": 190.4838,
-          "change_pct": -4.339214
-        },
-        "6_months": {
-          "nav": 177.8179,
-          "change_pct": 2.474666
-        },
-        "1_year": {
-          "nav": 184.0942,
-          "change_pct": -1.018989
-        },
-        "2_years": {
-          "nav": 173.6653,
-          "change_pct": 2.4329
-        },
-        "3_years": {
-          "nav": 121.6247,
-          "change_pct": 14.425654
-        },
-        "4_years": {
-          "nav": 101.7543,
-          "change_pct": 15.680406
-        },
-        "5_years": {
-          "nav": 93.6146,
-          "change_pct": 14.248283
-        },
-        "since_inception": {
-          "nav": 10.0,
-          "change_pct": 17.70288
-        }
-      },
-      "benchmark_returns": {
-        "1_month": {
-          "nav": 10661.33,
-          "change_pct": -0.004221
-        },
-        "3_months": {
-          "nav": 11419.78,
-          "change_pct": -6.645487
-        },
-        "6_months": {
-          "nav": 11105.94,
-          "change_pct": -4.007405
-        },
-        "1_year": {
-          "nav": 11671.26,
-          "change_pct": -8.656992
-        },
-        "2_years": {
-          "nav": 11120.83,
-          "change_pct": -2.089803
-        },
-        "3_years": {
-          "nav": 8355.24,
-          "change_pct": 8.462108
-        },
-        "4_years": {
-          "nav": 7851.2,
-          "change_pct": 7.947914
-        },
-        "5_years": {
-          "nav": 7638.9,
-          "change_pct": 6.893783
-        },
-        "since_inception": {
-          "nav": 1091.37,
-          "change_pct": 13.653355
         }
       }
     },
