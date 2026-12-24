@@ -1,118 +1,118 @@
 {
-  "run_at": "2026-12-23T00:37:19+00:00",
+  "run_at": "2026-12-24T00:37:02+00:00",
   "errors": [],
   "new_points": 18,
   "latest_portfolio_month": "202612",
-  "portfolio_changed": false,
+  "portfolio_changed": true,
   "missing_in_details": [],
-  "feed_nav_date": "2026-12-22",
+  "feed_nav_date": "2026-12-23",
   "funds": {
     "DAF": {
       "first": "2023-03-31",
-      "last": "2026-12-22",
-      "points": 922,
+      "last": "2026-12-23",
+      "points": 923,
       "stale": false
     },
     "EOF": {
       "first": "2022-12-31",
-      "last": "2026-12-22",
-      "points": 984,
+      "last": "2026-12-23",
+      "points": 985,
       "stale": false
     },
     "ESG": {
       "first": "2023-03-31",
-      "last": "2026-12-22",
-      "points": 922,
+      "last": "2026-12-23",
+      "points": 923,
       "stale": false
     },
     "FGF": {
       "first": "2023-12-31",
-      "last": "2026-12-22",
-      "points": 737,
+      "last": "2026-12-23",
+      "points": 738,
       "stale": false
     },
     "ICF": {
       "first": "2015-10-05",
-      "last": "2026-12-22",
-      "points": 2778,
+      "last": "2026-12-23",
+      "points": 2779,
       "stale": false
     },
     "ITF": {
       "first": "2009-01-12",
-      "last": "2026-12-22",
-      "points": 4448,
+      "last": "2026-12-23",
+      "points": 4449,
       "stale": false
     },
     "ITT": {
       "first": "2009-01-12",
-      "last": "2026-12-22",
-      "points": 4448,
+      "last": "2026-12-23",
+      "points": 4449,
       "stale": false
     },
     "MCF": {
       "first": "2015-10-05",
-      "last": "2026-12-22",
-      "points": 2778,
+      "last": "2026-12-23",
+      "points": 2779,
       "stale": false
     },
     "MIF": {
       "first": "2024-06-18",
-      "last": "2026-12-22",
-      "points": 623,
+      "last": "2026-12-23",
+      "points": 624,
       "stale": false
     },
     "RIF": {
       "first": "2024-03-31",
-      "last": "2026-12-22",
-      "points": 675,
+      "last": "2026-12-23",
+      "points": 676,
       "stale": false
     },
     "SCF": {
       "first": "2023-07-24",
-      "last": "2026-12-22",
-      "points": 846,
+      "last": "2026-12-23",
+      "points": 847,
       "stale": false
     },
     "TLC": {
       "first": "2008-01-11",
-      "last": "2026-12-22",
-      "points": 4693,
+      "last": "2026-12-23",
+      "points": 4694,
       "stale": false
     },
     "TSS": {
       "first": "2009-10-21",
-      "last": "2026-12-22",
-      "points": 4258,
+      "last": "2026-12-23",
+      "points": 4259,
       "stale": false
     },
     "WLA": {
       "first": "2007-01-12",
-      "last": "2026-12-22",
-      "points": 4941,
+      "last": "2026-12-23",
+      "points": 4942,
       "stale": false
     },
     "WLE": {
       "first": "2007-01-10",
-      "last": "2026-12-22",
-      "points": 4943,
+      "last": "2026-12-23",
+      "points": 4944,
       "stale": false
     },
     "WLF": {
       "first": "2007-02-12",
-      "last": "2026-12-22",
-      "points": 4921,
+      "last": "2026-12-23",
+      "points": 4922,
       "stale": false
     },
     "WLI": {
       "first": "2007-02-06",
-      "last": "2026-12-22",
-      "points": 4925,
+      "last": "2026-12-23",
+      "points": 4926,
       "stale": false
     },
     "WLS": {
       "first": "2007-01-18",
-      "last": "2026-12-22",
-      "points": 4936,
+      "last": "2026-12-23",
+      "points": 4937,
       "stale": false
     }
   },
