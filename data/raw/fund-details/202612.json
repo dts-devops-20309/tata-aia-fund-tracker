@@ -2,9 +2,9 @@
   "statusCode": 200,
   "successMsg": "success",
   "responseJson": {
-    "_id": "e7863036-ffdd-4aa1-9fea-8dec4982a366",
-    "_txId": "e7863036-ffdd-4aa1-9fea-8dec4982a366",
-    "_ts": 1798064223237,
+    "_id": "e1ddda39-e2b9-4c9c-8b71-386a98ab8f4c",
+    "_txId": "e1ddda39-e2b9-4c9c-8b71-386a98ab8f4c",
+    "_ts": 1798137607162,
     "*": "fund/details",
     "_operation": "fund_details",
     "_service": "fundService",
@@ -15,11 +15,11 @@
       "clientId": "fe715da3-f529-445e-b8eb-755713c3bcd0",
       "iss": "servicesplatform.tataaia.com",
       "aud": "servicesplatform.tataaia.com",
-      "iat": 1798064223,
-      "exp": 1798150623
+      "iat": 1798137607,
+      "exp": 1798138507
     },
     "_trace": {
-      "traceparent": "00-6bd1cd2229a4fb9d5ec49f5321a85a68-84e906f5b30084b2-01"
+      "traceparent": "00-ba5cfdc97f8afb6f80f0ab9609d0a63a-62e74053e664cb58-01"
     },
     "_traceAttrs": {},
     "fundDetails": {
@@ -4542,7 +4542,7 @@
     "_status": {
       "code": 0
     },
-    "_corrId": "e7863036-ffdd-4aa1-9fea-8dec4982a366",
-    "Current Date": "2026-12-24"
+    "_corrId": "e1ddda39-e2b9-4c9c-8b71-386a98ab8f4c",
+    "Current Date": "2026-12-25"
   }
 }
